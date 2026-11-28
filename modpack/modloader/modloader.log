@@ -1,0 +1,345 @@
+========================== Mod Loader 0.3.10 ==========================
+
+Game version: GTA SA 1.0 US
+Using Mod Loader folder "C:\Users\Duffy\Desktop\GTA\modloader\"
+Loading basic config file .data/config.ini
+
+Parsing command line
+Loaded menu fxt for locale 1046
+
+Looking for plugins...
+Reading plugins.ini
+Loading plugin module "gta3\std.asi.dll"
+Plugin module "gta3\std.asi.dll" loaded as gta3.std.asi Aug  8 2026 18:11:50 by LINK/2012
+Starting up plugin "gta3.std.asi"
+CLEO library version 4040400 found at "CLEO.asi"
+Loading plugin module "gta3\std.bank.dll"
+Plugin module "gta3\std.bank.dll" loaded as gta3.std.bank Aug  8 2026 18:12:04 by LINK/2012
+Starting up plugin "gta3.std.bank"
+Loading plugin module "gta3\std.data.dll"
+Plugin module "gta3\std.data.dll" loaded as gta3.std.data Aug  8 2026 18:11:50 by LINK/2012
+Starting up plugin "gta3.std.data"
+Loading plugin module "gta3\std.dmaudio.dll"
+Plugin module "gta3\std.dmaudio.dll" loaded as gta3.std.dmaudio Aug  8 2026 18:11:56 by Silent
+Starting up plugin "gta3.std.dmaudio"
+Warning: Failed to startup plugin "gta3.std.dmaudio", unloading it.
+Unloading plugin "gta3.std.dmaudio"
+Loading plugin module "gta3\std.fx.dll"
+Plugin module "gta3\std.fx.dll" loaded as gta3.std.fx Aug  8 2026 18:11:50 by LINK/2012
+Starting up plugin "gta3.std.fx"
+Loading plugin module "gta3\std.movies.dll"
+Plugin module "gta3\std.movies.dll" loaded as gta3.std.movies Aug  8 2026 18:11:50 by LINK/2012
+Starting up plugin "gta3.std.movies"
+Loading plugin module "gta3\std.scm.dll"
+Plugin module "gta3\std.scm.dll" loaded as gta3.std.scm Aug  8 2026 18:11:50 by LINK/2012
+Starting up plugin "gta3.std.scm"
+Loading plugin module "gta3\std.sprites.dll"
+Plugin module "gta3\std.sprites.dll" loaded as gta3.std.sprites Aug  8 2026 18:11:50 by LINK/2012
+Starting up plugin "gta3.std.sprites"
+Loading plugin module "gta3\std.stream.dll"
+Plugin module "gta3\std.stream.dll" loaded as gta3.std.stream Aug  8 2026 18:12:38 by LINK/2012
+Starting up plugin "gta3.std.stream"
+Loading plugin module "gta3\std.text.dll"
+Plugin module "gta3\std.text.dll" loaded as gta3.std.text Aug  8 2026 18:11:56 by LINK/2012
+Starting up plugin "gta3.std.text"
+Loading plugin module "gta3\std.tracks.dll"
+Plugin module "gta3\std.tracks.dll" loaded as gta3.std.tracks Aug  8 2026 18:12:03 by LINK/2012
+Starting up plugin "gta3.std.tracks"
+Reading profile named "Default" at "modloader.ini".
+Using profile named "Default".
+Using profile named "Default"
+
+
+Scanning mods at "modloader\\"...
+
+Scanning files at "modloader\\ambiente\"...
+Found file [0x000000020162C790] "CLEO\No Lightning Flash.cs" with handler "gta3.std.asi"
+
+Scanning files at "modloader\\crash fix\"...
+Found file [0x00000001F852387D] "crashes.asi" with handler "gta3.std.asi"
+No handler or callme for file "crashes.cfg"
+No handler or callme for file "crashes.log"
+
+Scanning files at "modloader\\mixsets\"...
+Found file [0x00000001802E32BD] "MixSets.asi" with handler "gta3.std.asi"
+No handler or callme for file "MixSets.ini"
+No handler or callme for file "MixSets.log"
+
+Scanning files at "modloader\\models\"...
+Found file [0x00000000CB298549] "effects.fxp" with handler "gta3.std.fx"
+Found file [0x000000003EB48530] "effectsPC.txd" with handler "gta3.std.fx"
+
+Scanning files at "modloader\\rundll32 fix\"...
+Found file [0x00000001058FE465] "rundll32exefix.asi" with handler "gta3.std.asi"
+
+Scanning files at "modloader\\silentpatch\"...
+Found file [0x000000013DC7E7D3] "SilentPatchSA.asi" with handler "gta3.std.asi"
+No handler or callme for file "SilentPatchSA.ini"
+
+Scanning files at "modloader\\_essentials\"...
+No handler or callme for file "FramerateVigilante\Framerate Vigilante.url"
+No handler or callme for file "FramerateVigilante\FramerateVigilante.ini"
+Found file [0x00000001E36DEFA8] "FramerateVigilante\FramerateVigilante.SA.asi" with handler "gta3.std.asi"
+No handler or callme for file "RepairGTA\RepairGTA.log"
+Found file [0x00000001266C5E35] "RepairGTA\RepairGTA.SA.asi" with handler "gta3.std.asi"
+No handler or callme for file "RepairGTA\RepairGTA.url"
+No handler or callme for file "RunDLL32 Fix\RunDLL32 Fix.url"
+Found file [0x00000001058FE465] "RunDLL32 Fix\rundll32exefix.asi" with handler "gta3.std.asi"
+No handler or callme for file "SilentPatch\SilentPatch.url"
+Found file [0x000000013DC7E7D3] "SilentPatch\SilentPatchSA.asi" with handler "gta3.std.asi"
+No handler or callme for file "SilentPatch\SilentPatchSA.ini"
+Found file [0x000000014321C33A] "Widescreen Fix by ThirteenAG\GTASA.WidescreenFix.asi" with handler "gta3.std.asi"
+No handler or callme for file "Widescreen Fix by ThirteenAG\GTASA.WidescreenFix.ini"
+No handler or callme for file "Widescreen Fix by ThirteenAG\Widescreen Fix.url"
+Found file [0x000000010EA6D88A] "Windowed Mode\III.VC.SA.WindowedMode.asi" with handler "gta3.std.asi"
+No handler or callme for file "Windowed Mode\III.VC.SA.WindowedMode.ini"
+
+Scanning files at "modloader\\_mods\"...
+Found file [0x000000011E38DABE] "FPS Counter\cleo\cleo_text\FPS Counter.fxt" with handler "gta3.std.text"
+Found file [0x0000000290A22866] "FPS Counter\cleo\FPS Counter.cs" with handler "gta3.std.asi"
+No handler or callme for file "FPS Counter\cleo\FPS Counter.ini"
+
+Updating mods for "modloader\\"...
+Updating state for "modloader\\_mods\"...
+Installing file "modloader\\_mods\fps counter\cleo\cleo_text\fps counter.fxt"
+Installing file "modloader\\_mods\fps counter\cleo\fps counter.cs"
+Updating state for "modloader\\models\"...
+Installing file "modloader\\models\effects.fxp"
+Installing file "modloader\\models\effectspc.txd"
+Updating state for "modloader\\mixsets\"...
+Installing file "modloader\\mixsets\mixsets.asi"
+File "modloader\\mixsets\mixsets.asi" imports patched via the Legacy method
+Updating state for "modloader\\ambiente\"...
+Installing file "modloader\\ambiente\cleo\no lightning flash.cs"
+Updating state for "modloader\\crash fix\"...
+Installing file "modloader\\crash fix\crashes.asi"
+File "modloader\\crash fix\crashes.asi" imports patched via the Legacy method
+Updating state for "modloader\\_essentials\"...
+Installing file "modloader\\_essentials\frameratevigilante\frameratevigilante.sa.asi"
+File "modloader\\_essentials\frameratevigilante\frameratevigilante.sa.asi" imports patched via the Legacy method
+Installing file "modloader\\_essentials\repairgta\repairgta.sa.asi"
+File "modloader\\_essentials\repairgta\repairgta.sa.asi" imports patched via the Legacy method
+Installing file "modloader\\_essentials\rundll32 fix\rundll32exefix.asi"
+File "modloader\\_essentials\rundll32 fix\rundll32exefix.asi" imports patched via the Legacy method
+Installing file "modloader\\_essentials\silentpatch\silentpatchsa.asi"
+File "modloader\\_essentials\silentpatch\silentpatchsa.asi" imports patched via the Legacy method
+Installing file "modloader\\_essentials\widescreen fix by thirteenag\gtasa.widescreenfix.asi"
+File "modloader\\_essentials\widescreen fix by thirteenag\gtasa.widescreenfix.asi" imports patched via the Legacy method
+Installing file "modloader\\_essentials\windowed mode\iii.vc.sa.windowedmode.asi"
+File "modloader\\_essentials\windowed mode\iii.vc.sa.windowedmode.asi" imports patched via the Legacy method
+Updating state for "modloader\\silentpatch\"...
+Installing file "modloader\\silentpatch\silentpatchsa.asi"
+Uninstalling file "modloader\\_essentials\silentpatch\silentpatchsa.asi"
+Failed to Uninstall file "modloader\\_essentials\silentpatch\silentpatchsa.asi"
+Failed to Install file "modloader\\silentpatch\silentpatchsa.asi"
+Updating state for "modloader\\rundll32 fix\"...
+Installing file "modloader\\rundll32 fix\rundll32exefix.asi"
+Uninstalling file "modloader\\_essentials\rundll32 fix\rundll32exefix.asi"
+Failed to Uninstall file "modloader\\_essentials\rundll32 fix\rundll32exefix.asi"
+Failed to Install file "modloader\\rundll32 fix\rundll32exefix.asi"
+Updating gta3.std.data state...
+Done updating gta3.std.data state.
+Starting up filesystem watcher...
+
+Mod Loader has started up!
+
+Opening file for streaming "MODELS\GTA3.IMG"
+Loading default font values "DATA\FONTS.DAT"
+Loading default vehicles handling "HANDLING.CFG"
+Loading default surface adhesion limits "data\surface.dat"
+Loading default surface infos "data\surfinfo.dat"
+Loading default surface audio infos "data\surfaud.dat"
+Loading default ped stats "DATA\PEDSTATS.DAT"
+Loading default decision maker "RANDOM.ped"
+Loading default decision maker "m_norm.ped"
+Loading default decision maker "m_plyr.ped"
+Loading default decision maker "RANDOM.grp"
+Loading default decision maker "MISSION.grp"
+Loading default decision maker "GangMbr.ped"
+Loading default decision maker "Cop.ped"
+Loading default decision maker "R_Norm.ped"
+Loading default decision maker "R_Tough.ped"
+Loading default decision maker "R_Weak.ped"
+Loading default decision maker "Fireman.ped"
+Loading default decision maker "m_empty.ped"
+Loading default decision maker "Indoors.ped"
+Loading default decision maker "RANDOM.grp"
+Loading default decision maker "RANDOM2.grp"
+Loading default time cycle properties "TIMECYC.DAT"
+Loading default population cycle properties "POPCYCLE.DAT"
+Loading default plants surface properties "PLANTS.DAT"
+Loading default anim association "DATA\ANIMGRP.DAT"
+Loading default stream config "stream.ini"
+Loading default fighting data "DATA\melee.dat"
+Preloading level file "DATA\DEFAULT.DAT"
+Loading default level file "DATA\DEFAULT.DAT"
+Preloading level file "DATA\GTA.DAT"
+Loading default level file "DATA\GTA.DAT"
+Loading preloaded level entries...
+Opening file for streaming "samp\custom.img"
+Opening file for streaming "samp\samp.img"
+Opening file for streaming "models\gta3.img"
+Opening file for streaming "models\gta_int.img"
+Opening file for streaming "samp\sampcol.img"
+Opening file for streaming "data\script\script.img"
+Opening file for streaming "models\cutscene.img"
+Loading default object types "data\default.ide"
+Loading default object types "data\vehicles.ide"
+Loading default object types "data\peds.ide"
+Loading default object types "data\maps\generic\vegepart.ide"
+Loading default object types "data\maps\generic\barriers.ide"
+Loading default object types "data\maps\generic\dynamic.ide"
+Loading default object types "data\maps\generic\dynamic2.ide"
+Loading default object types "data\maps\generic\multiobj.ide"
+Loading default object types "data\maps\generic\procobj.ide"
+Loading default object types "data\maps\la\lan.ide"
+Loading default object types "data\maps\la\lan2.ide"
+Loading default object types "data\maps\la\las.ide"
+Loading default object types "data\maps\la\las2.ide"
+Loading default object types "data\maps\la\lae.ide"
+Loading default object types "data\maps\la\lae2.ide"
+Loading default object types "data\maps\la\law2.ide"
+Loading default object types "data\maps\la\law.ide"
+Loading default object types "data\maps\la\lawn.ide"
+Loading default object types "data\maps\la\lahills.ide"
+Loading default object types "data\maps\la\laxref.ide"
+Loading default object types "data\maps\sf\sfn.ide"
+Loading default object types "data\maps\sf\sfs.ide"
+Loading default object types "data\maps\sf\sfse.ide"
+Loading default object types "data\maps\sf\sfe.ide"
+Loading default object types "data\maps\sf\sfw.ide"
+Loading default object types "data\maps\sf\sfxref.ide"
+Loading default object types "data\maps\vegas\vegasn.ide"
+Loading default object types "data\maps\vegas\vegass.ide"
+Loading default object types "data\maps\vegas\vegase.ide"
+Loading default object types "data\maps\vegas\vegasw.ide"
+Loading default object types "data\maps\vegas\vegaxref.ide"
+Loading default object types "data\maps\country\countryn.ide"
+Loading default object types "data\maps\country\countn2.ide"
+Loading default object types "data\maps\country\countrys.ide"
+Loading default object types "data\maps\country\countrye.ide"
+Loading default object types "data\maps\country\countryw.ide"
+Loading default object types "data\maps\country\counxref.ide"
+Loading default object types "data\maps\interior\int_la.ide"
+Loading default object types "data\maps\interior\int_sf.ide"
+Loading default object types "data\maps\interior\int_veg.ide"
+Loading default object types "data\maps\interior\int_cont.ide"
+Loading default object types "data\maps\leveldes\levelmap.ide"
+Loading default object types "data\maps\leveldes\levelxre.ide"
+Loading default object types "data\maps\interior\gen_int1.ide"
+Loading default object types "data\maps\interior\gen_int2.ide"
+Loading default object types "data\maps\interior\gen_intb.ide"
+Loading default object types "data\maps\interior\gen_int3.ide"
+Loading default object types "data\maps\interior\gen_int4.ide"
+Loading default object types "data\maps\interior\gen_int5.ide"
+Loading default object types "data\maps\interior\savehous.ide"
+Loading default object types "data\maps\interior\stadint.ide"
+Loading default object types "data\maps\leveldes\seabed.ide"
+Loading default object types "data\maps\interior\props.ide"
+Loading default object types "data\maps\interior\props2.ide"
+Loading default object types "data\maps\interior\propext.ide"
+Loading default object types "data\maps\veh_mods\veh_mods.ide"
+Loading default object types "data\txdcut.ide"
+Loading default object types "samp\samp.ide"
+Loading default object types "samp\custom.ide"
+Loading default object data "DATA\OBJECT.DAT"
+Loading default vehicle colours "DATA\CARCOLS.DAT"
+Loading default vehicle upgrades "DATA\CARMODS.DAT"
+Initializing the streaming...
+Using fastman92limitadjuster (72A30000).
+Loading abstract cd directory...
+Abstract cd directory has been loaded.
+Loading default scene "data\map.zon"
+Loading default scene "data\info.zon"
+Loading default scene "data\maps\la\lan.ipl"
+Loading default scene "data\maps\la\lan2.ipl"
+Loading default scene "data\maps\la\las.ipl"
+Loading default scene "data\maps\la\las2.ipl"
+Loading default scene "data\maps\la\lae.ipl"
+Loading default scene "data\maps\la\lae2.ipl"
+Loading default scene "data\maps\la\law.ipl"
+Loading default scene "data\maps\la\lawn.ipl"
+Loading default scene "data\maps\la\law2.ipl"
+Loading default scene "data\maps\la\lahills.ipl"
+Loading default scene "data\maps\sf\sfn.ipl"
+Loading default scene "data\maps\sf\sfs.ipl"
+Loading default scene "data\maps\sf\sfse.ipl"
+Loading default scene "data\maps\sf\sfe.ipl"
+Loading default scene "data\maps\sf\sfw.ipl"
+Loading default scene "data\maps\vegas\vegasn.ipl"
+Loading default scene "data\maps\vegas\vegass.ipl"
+Loading default scene "data\maps\vegas\vegase.ipl"
+Loading default scene "data\maps\vegas\vegasw.ipl"
+Loading default scene "data\maps\country\countryn.ipl"
+Loading default scene "data\maps\country\countn2.ipl"
+Loading default scene "data\maps\country\countrys.ipl"
+Loading default scene "data\maps\country\countrye.ipl"
+Loading default scene "data\maps\country\countryw.ipl"
+Loading default scene "data\maps\interior\int_la.ipl"
+Loading default scene "data\maps\interior\int_sf.ipl"
+Loading default scene "data\maps\interior\int_veg.ipl"
+Loading default scene "data\maps\interior\int_cont.ipl"
+Loading default scene "data\maps\interior\gen_int1.ipl"
+Loading default scene "data\maps\interior\gen_int2.ipl"
+Loading default scene "data\maps\interior\gen_intb.ipl"
+Loading default scene "data\maps\interior\gen_int3.ipl"
+Loading default scene "data\maps\interior\gen_int4.ipl"
+Loading default scene "data\maps\interior\gen_int5.ipl"
+Loading default scene "data\maps\interior\stadint.ipl"
+Loading default scene "data\maps\interior\savehous.ipl"
+Loading default scene "data\maps\leveldes\levelmap.ipl"
+Loading default scene "data\maps\leveldes\seabed.ipl"
+Loading default scene "data\maps\paths.ipl"
+Loading default scene "data\maps\paths2.ipl"
+Loading default scene "data\maps\paths3.ipl"
+Loading default scene "data\maps\paths4.ipl"
+Loading default scene "data\maps\paths5.ipl"
+Loading default scene "data\maps\cull.ipl"
+Loading default scene "data\maps\tunnels.ipl"
+Loading default scene "data\maps\occlusf.ipl"
+Loading default scene "data\maps\occluveg.ipl"
+Loading default scene "data\maps\occlula.ipl"
+Loading default scene "data\maps\occluint.ipl"
+Loading default scene "data\maps\audiozon.ipl"
+Loading default scene "samp\samp.ipl"
+Loading default train track "data\paths\tracks.dat"
+Loading default train track "data\paths\tracks3.dat"
+Loading default train track "data\paths\tracks2.dat"
+Loading default train track "data\paths\tracks4.dat"
+Opening file for streaming "MODELS\PLAYER.IMG"
+Loading default clothes rules "DATA\CLOTHES.DAT"
+Loading default water level "DATA\water.dat"
+Loading default ped relationship data "DATA\PED.DAT"
+Loading default weapon data "DATA\WEAPON.DAT"
+Loading default ped groups "PEDGRP.DAT"
+Loading default car groups "CARGRP.DAT"
+Starting injected cleo script search 160CEC58 for version '0'...
+Injecting extra scripts into search 160CEC58...
+Injecting cleo script "modloader\\_mods\fps counter\cleo\fps counter.cs"
+Injecting cleo script "modloader\\ambiente\cleo\no lightning flash.cs"
+Finishing injected cleo script search 160CEC58...
+Starting injected cleo script search 160CEB18 for version '4'...
+Finishing injected cleo script search 160CEB18...
+Starting injected cleo script search 160CEA78 for version '3'...
+Finishing injected cleo script search 160CEA78...
+Loading default action reaction stats "DATA\AR_STATS.DAT"
+Loading default stat update conditions "DATA\STATDISP.DAT"
+Loading default shopping data "data\shopping.dat"
+Removing imported model file at index 0
+Loading default furniture data "data\furnitur.dat"
+Loading default procedural objects "data\procobj.dat"
+Removing imported model file at index 20000
+Removing imported model file at index 20001
+Removing imported model file at index 20002
+Removing imported model file at index 20003
+Removing imported model file at index 20000
+Removing imported model file at index 20001
+Removing imported model file at index 384
+Removing imported model file at index 385
+Removing imported model file at index 385
+Removing imported model file at index 386
+Removing imported model file at index 386
+Removing imported model file at index 387
+Removing imported model file at index 387
+Removing imported model file at index 388
+Removing imported model file at index 388

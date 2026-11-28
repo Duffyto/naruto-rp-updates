@@ -1,0 +1,8 @@
+#
+# Você pode usar algumas formatações aqui ou simplesmente trocar o texto na tela... só não mexa no "_FPSCN1" e "_FPSCN2" no inicio da linha!!! o resto, fique a vontade
+# COMO FORMATAR? Está tudo aqui: http://brmodstudio.forumeiros.com/t3507-iniciantedocumentacao-sobre-formatacao-de-textos
+#
+# ATENÇÃO: Só funciona no SAMP caso usar "SAMP FXT Fix". Caso este arquivo não for carregado, o script usará a formatação padrão do mod e não o que está neste arquivo.
+
+_FPSCN1 FPS ~1~
+_FPSCN2 FPS ~1~/~1~

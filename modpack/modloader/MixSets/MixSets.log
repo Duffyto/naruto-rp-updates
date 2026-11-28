@@ -1,0 +1,97 @@
+v4.3.7
+SAMP = true
+Open Limit Adjuster = true
+
+Mod: Language = 1
+Mod: Enabled = true 
+Mod: SAMPdisadvantage = true 
+Mod: LoadDistancesOnSAMP = true 
+System: ProcessPriority = 5
+System: FPSlimit = 60
+Gameplay: FixMouseStuck = true 
+Graphics: DisplayDialogAnyAR = true 
+Graphics: ForceAnisotropic = true 
+Graphics: Anisotropic = 16
+Graphics: ForceHighMirrorRes = true 
+Graphics: FxDistanceMult = 1.000000
+Graphics: NoStencilShadows = true 
+Simple Limit Adjuster: EnexEntries = 2
+Simple Limit Adjuster: CarMatPipeDataPool = 4
+Densities: MinDesiredLoadedVeh = 4
+Densities: NumDesiredLoadedVeh = 28
+Densities: DelayLoadDesiredVeh = 250
+Densities: MinLoadedGangVeh = 2
+Interface: VehColorGridSize = 0.700000
+
+Terminado de ler o ini na inicialização do jogo
+
+System: StreamMemory = 2048
+System: FPSlimit = 60
+System: MouseFix = true 
+System: SkipShutdown = true 
+Graphics: MotionBlurAlpha = 25
+Graphics: NoMotionBlur = true 
+Graphics: NoVertigoEffect = true 
+Graphics: NoHeatEffect = true 
+Graphics: LicenseTextFilter = 3
+Graphics: TextureFilterMin = 3
+Graphics: TextureFilterMax = 3
+Graphics: NoLowPoleShadows = true 
+Graphics: NoPlaneTrails = true 
+Graphics: Fix2DGunflash = true 
+Graphics: PlaneTrailsSegments = 1000
+Graphics: RainGroundSplashNum = 1.000000
+Graphics: NoRainNoise = true 
+Graphics: NoPointLights = true 
+Graphics: HeadlightSmoothMov = true 
+Graphics: VehShadowSmoothMov = true 
+Graphics: NoSkyStuff = true 
+Graphics: SunSize = 0.000000
+Graphics: SunBlockedByVehicles = true 
+Graphics: SunBlockedByPeds = true 
+Graphics: SunBlockedByObjects = true 
+Graphics: TireSmk_StartSize = 0.500000
+Graphics: TireSmk_DriftSize = 0.600000
+Graphics: TireSmk_BrakeSize = 0.300000
+Graphics: TireSmk_Life = 0.600000
+Graphics: TireSmk_UpForce = 0.200000
+Graphics: TireSmk_LumMin = 0.800000
+Graphics: TireSmk_LumMax = 1.000000
+Graphics: TireSmk_Alpha = 0.600000
+Graphics: TireSmk_DriftAlpha = 0.500000
+Graphics: TireEff_DustLife = 0.170000
+Graphics: TireEff_DustSize = 0.500000
+Graphics: TireEff_DustUpForce = 0.700000
+Graphics: TaxiLights = true 
+Graphics: NoWaterFog = true 
+Graphics: WaterFogDensity = 10
+Graphics: CameraPhotoQuality = 90
+Graphics: FireLensflare = 1
+Graphics: HideWeaponsOnVehicle = true 
+Graphics: ShadowsHeight = 0.020000
+Graphics: ShadowsHeightHack = 30.000000
+Graphics: WaterWavesRadius = 0
+Graphics: WaveLightingCamHei = 0.100000
+Graphics: BoatFoamLightingFix = 1.000000
+Graphics: NoWavesIfCamHeight = 0.000000
+Graphics: FOV = 1.000000
+Gameplay: DeadPedFreezeDelay = 5000
+Gameplay: WheelTurnSpeed = 0.100000
+Gameplay: NoPauseWhenUnfocus = true 
+Gameplay: NoIdleCam = true 
+Gameplay: FixMouseSensibility = true 
+Gameplay: Fix247Randomness = true 
+Gameplay: VehCamHeightOffset = 0.400000
+Densities: PedDrawDist = 300.000000
+Densities: ShadDist_Vehicles = 30.000000
+Densities: ShadDist_Peds = 25.000000
+Densities: LighDist_VehLight = 35.000000
+Densities: ShadDist_AllPerm = 50.000000
+Skid Marks: SkidRate = 70
+Interface: NoMoneyZeros = true 
+Interface: ColorableRadarDisc = true 
+Interface: NoMinimapOnInteriors = true 
+Audio: NoAmbientGuns = true 
+
+Terminado de ler o ini no primeiro frame.
+
