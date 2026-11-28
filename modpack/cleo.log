@@ -1,0 +1,59 @@
+28/11/2026 12:33:37.350 Log started.
+28/11/2026 12:33:37.350 Unprotecting memory region '.text': 0x00001000 (size: 0x00456000)
+28/11/2026 12:33:37.350 Unprotecting memory region '.rdata': 0x00458000 (size: 0x0004C000)
+28/11/2026 12:33:37.350 Unprotecting memory region '.text': 0x008B1000 (size: 0x0064A000)
+28/11/2026 12:33:37.351 Unloading plugins...
+28/11/2026 12:33:37.351 Loading plugin cleo/CLEO+.cleo
+28/11/2026 12:33:37.352 Loading plugin cleo/FileSystemOperations.cleo
+28/11/2026 12:33:37.353 Loading plugin cleo/IniFiles.cleo
+28/11/2026 12:33:37.354 Loading plugin cleo/IntOperations.cleo
+28/11/2026 12:33:37.355 Started on game of version: SA 1.0 us
+28/11/2026 12:33:37.355 Injecting MenuStatusNotifier...
+28/11/2026 12:33:37.355 Replacing call: 0x0057B9FD
+28/11/2026 12:33:37.355 Injecting DmaFix...
+28/11/2026 12:33:37.355 Replacing call: 0x0053E981
+28/11/2026 12:33:37.355 Injecting TextManager...
+28/11/2026 12:33:37.355 Injecting function at: 0x006A0050
+28/11/2026 12:33:37.355 Injecting SoundSystem...
+28/11/2026 12:33:37.355 Replacing call: 0x007487A8
+28/11/2026 12:33:37.355 Injecting CustomOpcodeSystem...
+28/11/2026 12:33:37.355 Injecting ScriptEngine...
+28/11/2026 12:33:37.355 Replacing call: 0x0046A21B
+28/11/2026 12:33:37.355 Replacing call: 0x0058D552
+28/11/2026 12:33:37.355 Replacing call: 0x0058FCE4
+28/11/2026 12:33:37.355 Replacing call: 0x0053BDD7
+28/11/2026 12:33:37.355 Replacing call: 0x005BA340
+28/11/2026 12:33:37.355 Replacing call: 0x005D4FD7
+28/11/2026 12:33:37.355 Replacing call: 0x005D18F0
+28/11/2026 12:33:37.355 Replacing call: 0x005D14D5
+28/11/2026 12:33:37.355 Injecting function at: 0x004667DB
+28/11/2026 12:33:38.747 Creating main window...
+28/11/2026 12:33:38.759 Found sound device 0: No sound
+28/11/2026 12:33:38.759 Found sound device 1 (default): Alto-falantes (High Definition Audio Device)
+28/11/2026 12:33:38.759 Found sound device 2: FxSound Speakers (FxSound Audio Enhancer)
+28/11/2026 12:33:38.759 Found sound device 3: Digital Audio (S/PDIF) (High Definition Audio Device)
+28/11/2026 12:33:38.759 Found sound device 4: Alto-falantes (USB AUDIO)
+28/11/2026 12:33:38.759 Found sound device 5: 4 - 24B1W1G5 (AMD High Definition Audio Device)
+28/11/2026 12:33:38.759 On system found 6 devices, 6 enabled devices, assuming device to use: 1 (Alto-falantes (High Definition Audio Device))
+28/11/2026 12:33:38.796 SoundSystem initialized
+28/11/2026 12:33:38.799 Floating-point audio supported!
+28/11/2026 12:33:38.801 Audio hardware acceleration disabled (no EAX)
+28/11/2026 12:33:39.926 Scripts exclusively initialized
+28/11/2026 12:33:39.930 Deleting dynamic fxts...
+28/11/2026 12:33:39.930 Cleaning up script data... 0 files, 0 libs, 0 file scans, 0 allocations...
+28/11/2026 12:33:39.930 Searching for cleo scripts
+28/11/2026 12:33:39.930 Loading custom script LoadFightStyleIFP.cs...
+28/11/2026 12:33:39.930 Registering custom script named LoadFig
+28/11/2026 12:33:39.930 Loading custom script ..\modloader\\_mods\fps counter\cleo\fps counter.cs...
+28/11/2026 12:33:39.931 Registering custom script named fps cou
+28/11/2026 12:33:39.931 Loading custom script ..\modloader\\ambiente\cleo\no lightning flash.cs...
+28/11/2026 12:33:39.931 Registering custom script named no ligh
+28/11/2026 12:33:50.955 Closing SoundSystem...
+28/11/2026 12:33:50.955 Freeing BASS library
+28/11/2026 12:33:50.955 SoundSystem closed!
+28/11/2026 12:33:50.956 Deleting fxts...
+28/11/2026 12:33:50.956 Unloading scripts...
+28/11/2026 12:33:50.956 Unregistering custom script named LoadFig
+28/11/2026 12:33:50.956 Unregistering custom script named fps cou
+28/11/2026 12:33:50.956 Unregistering custom script named no ligh
+28/11/2026 12:33:50.956 Log finished.

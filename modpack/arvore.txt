@@ -1,0 +1,1018 @@
+Listagem de caminhos de pasta
+O n£mero de sÇrie do volume Ç 3267-3920
+C:.
+|   $fastman92limitAdjuster.asi
+|   $fastman92limitAdjuster.exp
+|   $fastman92limitAdjuster.lib
+|   arvore.txt
+|   bass.dll
+|   By Thirore.txt
+|   CLEO.asi
+|   cleo.log
+|   CrashInfo.ini
+|   CrashInfo.SA.asi
+|   CrashList.txt
+|   DllTricks.dll
+|   eax.dll
+|   Essentials (Leiame - PT).txt
+|   Essentials (Readme - EN).txt
+|   Essentials Pack.url
+|   fastman92limitAdjuster.log
+|   fastman92limitAdjuster_GTASA.ini
+|   Fix dependencies (Redistributables, DirectX etc).url
+|   gtaweap3.ttf
+|   gta_sa.exe
+|   gta_sa.pdb
+|   III.VC.SA.LimitAdjuster.asi
+|   III.VC.SA.LimitAdjuster.ini
+|   libcurl.dll
+|   MinHook.x86.dll
+|   modloader.asi
+|   mouse.png
+|   ogg.dll
+|   rcon.exe
+|   samp-license.txt
+|   samp.dll
+|   samp.exe
+|   samp.saa
+|   sampaux3.ttf
+|   sampgui.png
+|   SAMPUninstall.exe
+|   samp_debug.exe
+|   stream.ini
+|   vorbis.dll
+|   vorbisFile.dll
+|   vorbisHooked.dll
+|   zlib1.dll
+|   _noDEP.asi
+|   
++---anim
+|       anim.img
+|       cuts.img
+|       ped.ifp
+|       
++---audio
+|   +---CONFIG
+|   |       AudioEventHistory.txt
+|   |       BankLkup.dat
+|   |       BankSlot.dat
+|   |       EventVol.dat
+|   |       PakFiles.dat
+|   |       StrmPaks.dat
+|   |       TrakLkup.dat
+|   |       
+|   +---SFX
+|   |       FEET
+|   |       GENRL
+|   |       PAIN_A
+|   |       SCRIPT
+|   |       SPC_EA
+|   |       SPC_FA
+|   |       SPC_GA
+|   |       SPC_NA
+|   |       SPC_PA
+|   |       
+|   \---streams
+|           AA
+|           ADVERTS
+|           AMBIENCE
+|           BEATS
+|           CH
+|           CO
+|           CR
+|           CUTSCENE
+|           DS
+|           HC
+|           MH
+|           MR
+|           NJ
+|           RE
+|           RG
+|           TK
+|           
++---CLEO
+|   |   CLEO+.cleo
+|   |   FileSystemOperations.cleo
+|   |   IniFiles.cleo
+|   |   IntOperations.cleo
+|   |   LoadFightStyleIFP.cs
+|   |   
+|   +---cleo_saves
+|   \---cleo_text
++---data
+|   |   animgrp.dat
+|   |   animviewer.dat
+|   |   ar_stats.dat
+|   |   AudioEvents.txt
+|   |   carcols.dat
+|   |   cargrp.dat
+|   |   carmods.dat
+|   |   cheatStrings.dat
+|   |   clothes.dat
+|   |   default.dat
+|   |   default.ide
+|   |   fonts.dat
+|   |   furnitur.dat
+|   |   gridref.dat
+|   |   gta.dat
+|   |   gtasa_melee_config.dat
+|   |   gtasa_radarBlipSpriteFilenames.dat
+|   |   gtasa_trainTypeCarriages.dat
+|   |   gtasa_vehicleAudioSettings.cfg
+|   |   gtasa_weapon_config.dat
+|   |   gta_quick.dat
+|   |   handling.cfg
+|   |   info.zon
+|   |   main.sc
+|   |   map.zon
+|   |   melee.dat
+|   |   model_special_features.dat
+|   |   numplate.dat
+|   |   object.dat
+|   |   ped.dat
+|   |   pedgrp.dat
+|   |   peds.ide
+|   |   pedstats.dat
+|   |   plants.dat
+|   |   polydensity.dat
+|   |   popcycle.dat
+|   |   procobj.dat
+|   |   shopping.dat
+|   |   statdisp.dat
+|   |   surface.dat
+|   |   surfaud.dat
+|   |   surfinfo.dat
+|   |   timecyc.dat
+|   |   timecycp.dat
+|   |   txdcut.ide
+|   |   vehicles.ide
+|   |   water.dat
+|   |   water1.dat
+|   |   weapon.dat
+|   |   
+|   +---Decision
+|   |   |   BLANK.ped
+|   |   |   Cop.ped
+|   |   |   FLAT.ped
+|   |   |   GangMbr.ped
+|   |   |   GROVE.ped
+|   |   |   Indoors.ped
+|   |   |   MISSION.grp
+|   |   |   MISSION.ped
+|   |   |   m_empty.ped
+|   |   |   m_infrm.ped
+|   |   |   m_norm.ped
+|   |   |   m_std.ped
+|   |   |   m_tough.ped
+|   |   |   m_weak.ped
+|   |   |   PedEvent.txt
+|   |   |   
+|   |   +---Allowed
+|   |   |       Cop.ped
+|   |   |       Fireman.ped
+|   |   |       GangMbr.ped
+|   |   |       Indoors.ped
+|   |   |       MISSION.grp
+|   |   |       m_empty.ped
+|   |   |       m_norm.ped
+|   |   |       m_plyr.ped
+|   |   |       m_steal.ped
+|   |   |       m_tough.ped
+|   |   |       m_weak.ped
+|   |   |       RANDOM.grp
+|   |   |       RANDOM.ped
+|   |   |       RANDOM2.grp
+|   |   |       R_Norm.ped
+|   |   |       R_Tough.ped
+|   |   |       R_Weak.ped
+|   |   |       
+|   |   +---andyd
+|   |   |       ADgrp.grp
+|   |   |       ADtemp.ped
+|   |   |       
+|   |   +---chris
+|   |   |       maf5.ped
+|   |   |       ryder3.ped
+|   |   |       
+|   |   +---ChrisM
+|   |   |       CMblnk.ped
+|   |   |       m_std_cm.ped
+|   |   |       
+|   |   +---Craig
+|   |   |       crack1.ped
+|   |   |       
+|   |   +---david
+|   |   |       dam_sec.ped
+|   |   |       hei2_sc.ped
+|   |   |       
+|   |   \---Imran
+|   |           sci1_is.ped
+|   |           std1_is.ped
+|   |           std2_is.ped
+|   |           
+|   +---Icons
+|   |       app.ico
+|   |       bin.ico
+|   |       saicon.ICN
+|   |       saicon2.ICN
+|   |       saicon3.ICN
+|   |       
+|   +---maps
+|   |   |   Audiozon.ipl
+|   |   |   cull.ipl
+|   |   |   occlu.ipl
+|   |   |   occluint.ipl
+|   |   |   occluLA.ipl
+|   |   |   occlusf.ipl
+|   |   |   occluveg.ipl
+|   |   |   paths.ipl
+|   |   |   paths2.ipl
+|   |   |   paths3.ipl
+|   |   |   paths4.ipl
+|   |   |   paths5.ipl
+|   |   |   tunnels.ipl
+|   |   |   txd.ide
+|   |   |   
+|   |   +---country
+|   |   |       countn2.ide
+|   |   |       countn2.ipl
+|   |   |       countrye.ide
+|   |   |       countrye.ipl
+|   |   |       countryN.ide
+|   |   |       countryN.ipl
+|   |   |       countryS.ide
+|   |   |       countryS.ipl
+|   |   |       countryW.ide
+|   |   |       countryw.ipl
+|   |   |       counxref.ide
+|   |   |       
+|   |   +---generic
+|   |   |       barriers.ide
+|   |   |       dynamic.ide
+|   |   |       dynamic2.ide
+|   |   |       multiobj.ide
+|   |   |       procobj.ide
+|   |   |       vegepart.ide
+|   |   |       
+|   |   +---interior
+|   |   |       gen_int1.ide
+|   |   |       gen_int1.ipl
+|   |   |       gen_int2.ide
+|   |   |       gen_int2.ipl
+|   |   |       gen_int3.ide
+|   |   |       gen_int3.ipl
+|   |   |       gen_int4.ide
+|   |   |       gen_int4.ipl
+|   |   |       gen_int5.ide
+|   |   |       gen_int5.ipl
+|   |   |       gen_intb.ide
+|   |   |       gen_intb.ipl
+|   |   |       int_cont.ide
+|   |   |       int_cont.ipl
+|   |   |       int_LA.ide
+|   |   |       int_LA.ipl
+|   |   |       int_SF.ide
+|   |   |       int_SF.ipl
+|   |   |       int_veg.ide
+|   |   |       int_veg.ipl
+|   |   |       propext.ide
+|   |   |       props.ide
+|   |   |       props2.ide
+|   |   |       savehous.ide
+|   |   |       savehous.ipl
+|   |   |       stadint.ide
+|   |   |       stadint.ipl
+|   |   |       
+|   |   +---LA
+|   |   |       LAe.ide
+|   |   |       LAe.ipl
+|   |   |       LAe2.ide
+|   |   |       LAe2.ipl
+|   |   |       LAhills.ide
+|   |   |       LAhills.ipl
+|   |   |       LAn.ide
+|   |   |       LAn.ipl
+|   |   |       LAn2.ide
+|   |   |       LAn2.ipl
+|   |   |       LAs.ide
+|   |   |       LAs.ipl
+|   |   |       LAs2.ide
+|   |   |       LAs2.ipl
+|   |   |       LAw.ide
+|   |   |       LAw.ipl
+|   |   |       LAw2.ide
+|   |   |       LAw2.ipl
+|   |   |       LaWn.ide
+|   |   |       LaWn.ipl
+|   |   |       LAxref.ide
+|   |   |       
+|   |   +---leveldes
+|   |   |       leveldes.ide
+|   |   |       leveldes.ipl
+|   |   |       levelmap.ide
+|   |   |       levelmap.ipl
+|   |   |       levelxre.ide
+|   |   |       seabed.ide
+|   |   |       seabed.ipl
+|   |   |       
+|   |   +---SF
+|   |   |       SFe.ide
+|   |   |       SFe.ipl
+|   |   |       SFn.ide
+|   |   |       SFn.ipl
+|   |   |       SFs.ide
+|   |   |       SFs.ipl
+|   |   |       SFSe.ide
+|   |   |       SFSe.ipl
+|   |   |       SFw.ide
+|   |   |       SFw.ipl
+|   |   |       SFxref.ide
+|   |   |       
+|   |   +---vegas
+|   |   |       vegasE.ide
+|   |   |       vegasE.ipl
+|   |   |       VegasN.ide
+|   |   |       vegasN.ipl
+|   |   |       VegasS.ide
+|   |   |       vegasS.ipl
+|   |   |       VegasW.ide
+|   |   |       vegasW.ipl
+|   |   |       vegaxref.ide
+|   |   |       vegaxref.ipl
+|   |   |       
+|   |   \---veh_mods
+|   |           veh_mods.ide
+|   |           
+|   +---Paths
+|   |       carrec.img
+|   |       gtasa_tracks_config.dat
+|   |       NODES0.DAT
+|   |       NODES1.DAT
+|   |       NODES10.DAT
+|   |       NODES11.DAT
+|   |       NODES12.DAT
+|   |       NODES13.DAT
+|   |       NODES14.DAT
+|   |       NODES15.DAT
+|   |       NODES16.DAT
+|   |       NODES17.DAT
+|   |       NODES18.DAT
+|   |       NODES19.DAT
+|   |       NODES2.DAT
+|   |       NODES20.DAT
+|   |       NODES21.DAT
+|   |       NODES22.DAT
+|   |       NODES23.DAT
+|   |       NODES24.DAT
+|   |       NODES25.DAT
+|   |       NODES26.DAT
+|   |       NODES27.DAT
+|   |       NODES28.DAT
+|   |       NODES29.DAT
+|   |       NODES3.DAT
+|   |       NODES30.DAT
+|   |       NODES31.DAT
+|   |       NODES32.DAT
+|   |       NODES33.DAT
+|   |       NODES34.DAT
+|   |       NODES35.DAT
+|   |       NODES36.DAT
+|   |       NODES37.DAT
+|   |       NODES38.DAT
+|   |       NODES39.DAT
+|   |       NODES4.DAT
+|   |       NODES40.DAT
+|   |       NODES41.DAT
+|   |       NODES42.DAT
+|   |       NODES43.DAT
+|   |       NODES44.DAT
+|   |       NODES45.DAT
+|   |       NODES46.DAT
+|   |       NODES47.DAT
+|   |       NODES48.DAT
+|   |       NODES49.DAT
+|   |       NODES5.DAT
+|   |       NODES50.DAT
+|   |       NODES51.DAT
+|   |       NODES52.DAT
+|   |       NODES53.DAT
+|   |       NODES54.DAT
+|   |       NODES55.DAT
+|   |       NODES56.DAT
+|   |       NODES57.DAT
+|   |       NODES58.DAT
+|   |       NODES59.DAT
+|   |       NODES6.DAT
+|   |       NODES60.DAT
+|   |       NODES61.DAT
+|   |       NODES62.DAT
+|   |       NODES63.DAT
+|   |       NODES7.DAT
+|   |       NODES8.DAT
+|   |       NODES9.DAT
+|   |       ROADBLOX.DAT
+|   |       spath0.dat
+|   |       tracks.dat
+|   |       tracks2.dat
+|   |       tracks3.dat
+|   |       tracks4.dat
+|   |       train.dat
+|   |       train2.dat
+|   |       
+|   \---script
+|           main.scm
+|           script.img
+|           
++---gamemodes
+|   \---includes
+|           blackleg.inc
+|           fightstyle.inc
+|           ifp_streamer.inc
+|           
++---models
+|   |   cutscene.img
+|   |   effects.fxp
+|   |   effectsPC.txd
+|   |   fonts.txd
+|   |   fronten1.txd
+|   |   fronten2.txd
+|   |   fronten3.txd
+|   |   fronten_pc.txd
+|   |   gta3.img
+|   |   gta_int.img
+|   |   hud.txd
+|   |   misc.txd
+|   |   particle.txd
+|   |   pcbtns.txd
+|   |   player.img
+|   |   
+|   +---coll
+|   |       peds.col
+|   |       vehicles.col
+|   |       weapons.col
+|   |       
+|   +---generic
+|   |       air_vlo.DFF
+|   |       arrow.DFF
+|   |       hoop.dff
+|   |       vehicle.txd
+|   |       wheels.DFF
+|   |       wheels.txd
+|   |       zonecylb.DFF
+|   |       
+|   +---grass
+|   |       grass0_1.dff
+|   |       grass0_2.dff
+|   |       grass0_3.dff
+|   |       grass0_4.dff
+|   |       grass1_1.dff
+|   |       grass1_2.dff
+|   |       grass1_3.dff
+|   |       grass1_4.dff
+|   |       grass2_1.dff
+|   |       grass2_2.dff
+|   |       grass2_3.dff
+|   |       grass2_4.dff
+|   |       grass3_1.dff
+|   |       grass3_2.dff
+|   |       grass3_3.dff
+|   |       grass3_4.dff
+|   |       plant1.dff
+|   |       plant1.txd
+|   |       
+|   \---txd
+|           intro1.txd
+|           intro2.txd
+|           INTRO3.TXD
+|           intro4.txd
+|           LD_BEAT.txd
+|           LD_BUM.txd
+|           LD_CARD.txd
+|           LD_CHAT.txd
+|           LD_DRV.txd
+|           LD_DUAL.txd
+|           ld_grav.txd
+|           LD_NONE.txd
+|           LD_OTB.txd
+|           LD_OTB2.txd
+|           LD_PLAN.txd
+|           LD_POKE.txd
+|           LD_POOL.txd
+|           LD_RACE.txd
+|           LD_RCE1.txd
+|           LD_RCE2.txd
+|           LD_RCE3.txd
+|           LD_RCE4.txd
+|           LD_RCE5.txd
+|           LD_ROUL.txd
+|           ld_shtr.txd
+|           LD_SLOT.txd
+|           LD_SPAC.txd
+|           LD_TATT.txd
+|           load0uk.txd
+|           loadsc0.txd
+|           loadsc1.txd
+|           loadsc10.txd
+|           loadsc11.txd
+|           loadsc12.txd
+|           loadsc13.txd
+|           loadsc14.txd
+|           loadsc2.txd
+|           loadsc3.txd
+|           loadsc4.txd
+|           loadsc5.txd
+|           loadsc6.txd
+|           loadsc7.txd
+|           loadsc8.txd
+|           loadsc9.txd
+|           LOADSCS.txd
+|           LOADSUK.txd
+|           outro.txd
+|           splash1.txd
+|           splash2.txd
+|           splash3.txd
+|           
++---modloader
+|   |   modloader.ini
+|   |   modloader.log
+|   |   
+|   +---.data
+|   |   |   CHANGELOG.md
+|   |   |   Command Line Arguments.md
+|   |   |   config.ini
+|   |   |   config.ini.0
+|   |   |   Leia-me.md
+|   |   |   LICENSE
+|   |   |   modloader.ini.0
+|   |   |   plugins.ini.0
+|   |   |   Profiles.md
+|   |   |   Readme.md
+|   |   |   
+|   |   +---licenses
+|   |   |       boost.txt
+|   |   |       cereal.txt
+|   |   |       tinympl.txt
+|   |   |       utf8-cpp.txt
+|   |   |       
+|   |   +---plugins
+|   |   |   |   plugins.ini
+|   |   |   |   
+|   |   |   \---gta3
+|   |   |           std.asi.dll
+|   |   |           std.asi.md
+|   |   |           std.bank.dll
+|   |   |           std.bank.md
+|   |   |           std.data.dll
+|   |   |           std.data.md
+|   |   |           std.dmaudio.dll
+|   |   |           std.dmaudio.md
+|   |   |           std.fx.dll
+|   |   |           std.fx.md
+|   |   |           std.movies.dll
+|   |   |           std.movies.md
+|   |   |           std.scm.dll
+|   |   |           std.scm.md
+|   |   |           std.sprites.dll
+|   |   |           std.sprites.md
+|   |   |           std.stream.dll
+|   |   |           std.stream.md
+|   |   |           std.text.dll
+|   |   |           std.text.md
+|   |   |           std.tracks.dll
+|   |   |           std.tracks.md
+|   |   |           
+|   |   \---text
+|   |       +---1033
+|   |       |       menu.fxt
+|   |       |       
+|   |       +---1046
+|   |       |       menu.fxt
+|   |       |       
+|   |       \---2070
+|   |               menu.fxt
+|   |               
+|   +---.profiles
+|   +---Ambiente
+|   |   \---CLEO
+|   |           No Lightning Flash.cs
+|   |           
+|   +---Crash Fix
+|   |       crashes.asi
+|   |       crashes.cfg
+|   |       crashes.log
+|   |       
+|   +---Custom Teleport
+|   |   \---CLEO
+|   |           custom_teleport.cs
+|   |           
+|   +---Estilos de Luta
+|   |       FIGHTSTYLE.ifp
+|   |       modloader.ini
+|   |       
+|   +---Kurohige
+|   |   |   Kurohige_Power.cs
+|   |   |   Yami_Yami.ifp
+|   |   |   Yami_Yami_Nomi.cs
+|   |   |   
+|   |   \---Sound
+|   |           bh.mp3
+|   |           bh2.mp3
+|   |           kuro.mp3
+|   |           kuro2.mp3
+|   |           kuro3.mp3
+|   |           kuro4.mp3
+|   |           lb.mp3
+|   |           sok.mp3
+|   |           sok2.mp3
+|   |           sok3.mp3
+|   |           sok4.mp3
+|   |           zehaha.mp3
+|   |           
+|   +---MixSets
+|   |       MixSets.asi
+|   |       MixSets.ini
+|   |       MixSets.log
+|   |       
+|   +---models
+|   |       effects.fxp
+|   |       effectsPC.txd
+|   |       
+|   +---modloader
+|   |   \---Gatlinggun
+|   |       +---Cleo
+|   |       |   |   Gatling.cs
+|   |       |   |   
+|   |       |   \---sound
+|   |       |       \---Gatling
+|   |       |               gatling0.mp3
+|   |       |               gatling2.mp3
+|   |       |               gomu.mp3
+|   |       |               gomu2.mp3
+|   |       |               gomu3.mp3
+|   |       |               
+|   |       \---gta3.img
+|   |               GGTN.dff
+|   |               GGTN.txd
+|   |               Gomu_Gomu.ifp
+|   |               tangan.png
+|   |               
+|   +---Project Titanic
+|   |   |   loader.txt
+|   |   |   
+|   |   +---data
+|   |   |   \---maps
+|   |   |           titanic.col
+|   |   |           titanic.IDE
+|   |   |           titanic.IPL
+|   |   |           titanic_int.col
+|   |   |           titanic_int.IDE
+|   |   |           titanic_int.IPL
+|   |   |           
+|   |   +---img
+|   |   |       1classentrance.dff
+|   |   |       1class_bed.dff
+|   |   |       1class_cafe.dff
+|   |   |       1class_corridors.dff
+|   |   |       1class_lounge1.dff
+|   |   |       1class_lounge2.dff
+|   |   |       1class_Lunchroom.dff
+|   |   |       1class_lunchroom1_5.dff
+|   |   |       1class_lunchroom2.dff
+|   |   |       1class_lunchroom2_5.dff
+|   |   |       1class_ward.dff
+|   |   |       2class_aftstairs.dff
+|   |   |       2class_staircase1.dff
+|   |   |       3class_lounge1.dff
+|   |   |       3class_lounge2.dff
+|   |   |       3class_lounge3.dff
+|   |   |       3rdclass_open.dff
+|   |   |       crews_corridors.dff
+|   |   |       door1.dff
+|   |   |       grand_staircase1.dff
+|   |   |       grand_staircase2.dff
+|   |   |       grand_staircase3.dff
+|   |   |       grand_staircase4.dff
+|   |   |       grand_staircase4_2.dff
+|   |   |       grand_staircase5.dff
+|   |   |       grand_staircase6.dff
+|   |   |       grand_staircase6_2.dff
+|   |   |       grand_staircase7.dff
+|   |   |       grand_staircase8.dff
+|   |   |       grand_staircase8_1.dff
+|   |   |       grand_staircase8_2.dff
+|   |   |       grand_staircase9.dff
+|   |   |       hull1.dff
+|   |   |       hull1_2.dff
+|   |   |       hull1_3.dff
+|   |   |       hull1_4.dff
+|   |   |       hull1_5.dff
+|   |   |       hull1_6.dff
+|   |   |       hull1_7.dff
+|   |   |       hull1_8.dff
+|   |   |       hull1_9.dff
+|   |   |       hull2.dff
+|   |   |       hull2_1.dff
+|   |   |       hull2_10.dff
+|   |   |       hull2_11.dff
+|   |   |       hull2_12.dff
+|   |   |       hull2_13.dff
+|   |   |       hull2_14.dff
+|   |   |       hull2_15.dff
+|   |   |       hull2_16.dff
+|   |   |       hull2_2.dff
+|   |   |       hull2_3.dff
+|   |   |       hull2_4.dff
+|   |   |       hull2_5.dff
+|   |   |       hull2_6.dff
+|   |   |       hull2_7.dff
+|   |   |       hull2_8.dff
+|   |   |       hull2_9.dff
+|   |   |       hull3.dff
+|   |   |       hull3_1.dff
+|   |   |       hull3_2.dff
+|   |   |       hull3_3.dff
+|   |   |       hull3_4.dff
+|   |   |       hull3_5.dff
+|   |   |       hull4.dff
+|   |   |       hull4_1.dff
+|   |   |       hull4_10.dff
+|   |   |       hull4_2.dff
+|   |   |       hull4_3.dff
+|   |   |       hull4_4.dff
+|   |   |       hull4_5.dff
+|   |   |       hull4_6.dff
+|   |   |       hull4_7.dff
+|   |   |       hull4_8.dff
+|   |   |       hull4_9.dff
+|   |   |       hull5.dff
+|   |   |       hull5_1.dff
+|   |   |       hull5_2.dff
+|   |   |       hull5_3.dff
+|   |   |       hull5_4.dff
+|   |   |       hull5_5.dff
+|   |   |       mobile_specchio.dff
+|   |   |       palmcourt.dff
+|   |   |       Reading_Writing.dff
+|   |   |       scotland_road.dff
+|   |   |       Smoking_room1.dff
+|   |   |       Smoking_room2.dff
+|   |   |       swimming_pool.dff
+|   |   |       titanictex.txd
+|   |   |       titanictexint.txd
+|   |   |       titanic_lamp_ext.dff
+|   |   |       turk_bath.dff
+|   |   |       
+|   |   \---Radar
+|   |           radar126.txd
+|   |           radar127.txd
+|   |           
+|   +---RunDLL32 Fix
+|   |       rundll32exefix.asi
+|   |       
+|   +---SilentPatch
+|   |       SilentPatchSA.asi
+|   |       SilentPatchSA.ini
+|   |       
+|   +---Skin Selector (c)
+|   |   +---CLEO
+|   |   |       skin_c.cs
+|   |   |       skin_c.txt
+|   |   |       
+|   |   \---skin.img
+|   |       |   Belamy.dff
+|   |       |   Belamy.txd
+|   |       |   Caesar.dff
+|   |       |   Caesar.txd
+|   |       |   Garp.dff
+|   |       |   Garp.txd
+|   |       |   Kuro.dff
+|   |       |   Kuro.txd
+|   |       |   Sabo.dff
+|   |       |   Sabo.txd
+|   |       |   Shanks.dff
+|   |       |   Shanks.txd
+|   |       |   Skz_V1.dff
+|   |       |   Skz_V1.txd
+|   |       |   Skz_V2.dff
+|   |       |   Skz_V2.txd
+|   |       |   Teach.dff
+|   |       |   Teach.txd
+|   |       |   Trafalwar.dff
+|   |       |   Trafalwar.txd
+|   |       |   
+|   |       +---Akainu_Timeskip
+|   |       |   |   Skz_V1.dff
+|   |       |   |   Skz_V1.txd
+|   |       |   |   Skz_V2.dff
+|   |       |   |   Skz_V2.txd
+|   |       |   |   
+|   |       |   \---Normal Size (DFF)
+|   |       |           Skz_V1.dff
+|   |       |           Skz_V2.dff
+|   |       |           
+|   |       +---Bellamy
+|   |       |   |   Belamy.dff
+|   |       |   |   Belamy.txd
+|   |       |   |   
+|   |       |   \---Normal Size (DFF)
+|   |       |           Belamy.dff
+|   |       |           
+|   |       +---Caesar_Clown
+|   |       |       Caesar.dff
+|   |       |       Caesar.txd
+|   |       |       
+|   |       +---Captain_Kuro
+|   |       |       Kuro.dff
+|   |       |       Kuro.txd
+|   |       |       
+|   |       +---Law
+|   |       |       Trafalwar.dff
+|   |       |       Trafalwar.txd
+|   |       |       
+|   |       +---Marshall_D_Teach
+|   |       |   |   Kurohige_01.jpg
+|   |       |   |   Kurohige_02.jpg
+|   |       |   |   Kurohige_03.jpg
+|   |       |   |   Read Me.txt
+|   |       |   |   Teach.dff
+|   |       |   |   Teach.txd
+|   |       |   |   
+|   |       |   \---Normal Size (DFF)
+|   |       |           Teach.dff
+|   |       |           
+|   |       +---Monkey_D_Garp
+|   |       |       Garp.dff
+|   |       |       Garp.txd
+|   |       |       Garp_01.jpg
+|   |       |       Garp_02.jpg
+|   |       |       Garp_03.jpg
+|   |       |       Read Me.txt
+|   |       |       
+|   |       +---Mugiwara
+|   |       |   +---Chopper (ant time skip)
+|   |       |   |       chopper.dff
+|   |       |   |       chopper.txd
+|   |       |   |       Read-me.txt
+|   |       |   |       
+|   |       |   +---Luffy
+|   |       |   |       Lufy.dff
+|   |       |   |       Lufy.txd
+|   |       |   |       Misaki Modding.txt
+|   |       |   |       
+|   |       |   +---Luffy (ant time skip)
+|   |       |   |       luffy1 (£‡„·‚Ï).txd
+|   |       |   |       luffy1.dff
+|   |       |   |       luffy2 (‡†§Æ·‚Ï).txd
+|   |       |   |       luffy2.dff
+|   |       |   |       luffy3 (ß´Æ·‚Ï).txd
+|   |       |   |       luffy3.dff
+|   |       |   |       
+|   |       |   +---Luffy Gear 4th
+|   |       |   |       Gear4.dff
+|   |       |   |       Gear4.txd
+|   |       |   |       Luffy_01.jpg
+|   |       |   |       Luffy_02.jpg
+|   |       |   |       Luffy_03.jpg
+|   |       |   |       Read Me.txt
+|   |       |   |       
+|   |       |   +---Luffy Snake
+|   |       |   |       luffy_snakeman.dff
+|   |       |   |       luffy_snakeman.txd
+|   |       |   |       
+|   |       |   +---luffy Wano
+|   |       |   |       Luffywano.dff
+|   |       |   |       luffywano.txd
+|   |       |   |       
+|   |       |   +---Nami (ant time skip)
+|   |       |   |       nami.dff
+|   |       |   |       nami.txd
+|   |       |   |       
+|   |       |   +---Nico (ant time skip)
+|   |       |   |       nico.dff
+|   |       |   |       nico.txd
+|   |       |   |       
+|   |       |   +---Nico Robin Ponytail
+|   |       |   |       Nic_Pnt.dff
+|   |       |   |       Nic_Pnt.txd
+|   |       |   |       
+|   |       |   +---Sanji (ant time skip)
+|   |       |   |       Read-me.txt
+|   |       |   |       sanji1.dff
+|   |       |   |       sanji1.txd
+|   |       |   |       sanji2.dff
+|   |       |   |       sanji2.txd
+|   |       |   |       
+|   |       |   +---Usop (ant time skip)
+|   |       |   |       Readme.txt
+|   |       |   |       usopb1a.dff
+|   |       |   |       usopb1a.txd
+|   |       |   |       usopb1b.dff
+|   |       |   |       usopb1b.txd
+|   |       |   |       usopp1a.dff
+|   |       |   |       usopp1a.txd
+|   |       |   |       usopp1b.dff
+|   |       |   |       usopp1b.txd
+|   |       |   |       
+|   |       |   +---Vinsmoke Sanji (Whole Cake)
+|   |       |   |       Read Me.txt
+|   |       |   |       Sanji.dff
+|   |       |   |       Sanji.txd
+|   |       |   |       Vinsmoke_Sanji_01.jpg
+|   |       |   |       Vinsmoke_Sanji_02.jpg
+|   |       |   |       
+|   |       |   +---Zoro (ant time skip)
+|   |       |   |       Readme.txt
+|   |       |   |       zoro1.dff
+|   |       |   |       zoro1.txd
+|   |       |   |       zoro1a.dff
+|   |       |   |       zoro1a.txd
+|   |       |   |       zoro2.dff
+|   |       |   |       zoro2.txd
+|   |       |   |       zoro2a.dff
+|   |       |   |       zoro2a.txd
+|   |       |   |       
+|   |       |   \---Zoro roronoa
+|   |       |           Zoro.dff
+|   |       |           Zoro.txd
+|   |       |           
+|   |       +---Sabo
+|   |       |   |   Sabo.dff
+|   |       |   |   Sabo.txd
+|   |       |   |   
+|   |       |   +---Sabo Without Weapon
+|   |       |   |       Sabo.dff
+|   |       |   |       
+|   |       |   \---Weapon
+|   |       |           Katana.dff
+|   |       |           Katana.txd
+|   |       |           
+|   |       \---Shanks Akagami
+|   |           |   Shanks.dff
+|   |           |   Shanks.txd
+|   |           |   
+|   |           +---No Sword (DFF)
+|   |           |       Shanks.dff
+|   |           |       
+|   |           \---Shanks weapon
+|   |                   Katana.dff
+|   |                   Katana.txd
+|   |                   
+|   +---_ESSENTIALS
+|   |   +---FramerateVigilante
+|   |   |       Framerate Vigilante.url
+|   |   |       FramerateVigilante.ini
+|   |   |       FramerateVigilante.SA.asi
+|   |   |       
+|   |   +---RepairGTA
+|   |   |       RepairGTA.log
+|   |   |       RepairGTA.SA.asi
+|   |   |       RepairGTA.url
+|   |   |       
+|   |   +---RunDLL32 Fix
+|   |   |       RunDLL32 Fix.url
+|   |   |       rundll32exefix.asi
+|   |   |       
+|   |   +---SilentPatch
+|   |   |       SilentPatch.url
+|   |   |       SilentPatchSA.asi
+|   |   |       SilentPatchSA.ini
+|   |   |       
+|   |   +---Widescreen Fix by ThirteenAG
+|   |   |       GTASA.WidescreenFix.asi
+|   |   |       GTASA.WidescreenFix.ini
+|   |   |       Widescreen Fix.url
+|   |   |       
+|   |   \---Windowed Mode
+|   |           III.VC.SA.WindowedMode.asi
+|   |           III.VC.SA.WindowedMode.ini
+|   |           
+|   \---_MODS
+|       \---FPS Counter
+|           \---cleo
+|               |   FPS Counter.cs
+|               |   FPS Counter.ini
+|               |   
+|               \---cleo_text
+|                       FPS Counter.fxt
+|                       
++---movies
+|       GTAtitles.mpg
+|       Logo.mpg
+|       
++---SAMP
+|       blanktex.txd
+|       CUSTOM.ide
+|       custom.img
+|       custom.img.bak
+|       samaps.txd
+|       SAMP.ide
+|       SAMP.img
+|       SAMP.ipl
+|       SAMPCOL.img
+|       
++---scripts
+|       global.ini
+|       
+\---text
+        american.gxt
+        

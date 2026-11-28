@@ -1,0 +1,66 @@
+  __  __ _      __  __           _     
+ |  \/  (_)    |  \/  |         | | 2026
+ | \  / |___  _| \  / | ___   __| |___ 
+ | |\/| | \ \/ / |\/| |/ _ \ / _` / __|
+ | |  | | |>  <| |  | | (_) | (_| \__ \
+ |_|  |_|_/_/\_\_|  |_|\___/ \__,_|___/
+                                       
+
+=======   MixMods.com.br   ======= - Melhor visualizável em fontes mono-espaçadas, como "Consolas".
+
+
+------- Instruções:
+
+Extraia TUDO para a pasta do seu GTA SA.
+
+Caso seu GTA seja Steam/RLG, faça downgrade: https://www.mixmods.com.br/2021/09/primeiros-passos-para-montar-um-gta-modificado/#Downgrade
+
+
+== Mods incluídos neste pack:
+EXE 1.0 US Hoodlum + 4 GB largeaddress patch
+Silent's ASI Loader v1.5
+CLEO v4.4.4 (sem arquivos para desenvolvedores)
+CLEO+ v1.2.0 (sem arquivos para desenvolvedores)
+ModLoader v0.3.10
+SilentPatch Build 34.1
+Widescreen Fix by ThirteenAG (Unofficial) 29/11/24
+Windowed Mode v2.2
+Framerate Vigilante 01/10/26
+CrashInfo v1.2.1
+RepairGTA Build 5 14/08/23
+RunDLL32 Fix
+NoDEP
+
+
+Na pasta "(ESSENTIALS README)" inclui todos os arquivos Leiame (IGNORE AS INSTRUÇÕES DE INSTALAÇÃO NELES).
+Também, um atalho para o post de cada mod para mais informações (é muito importante ler para aprender o que o mod faz, possíveis problemas etc)
+
+A pasta "(fix dependencies)" pode não ser necessária para você, mas dê uma olhada, principalmente se você formatou o PC recentemente.
+
+
+Ainda há diversos mods importantes para instalar, como Open Limit Adjuster, MixSets etc.
+NÃO DEIXE DE SEGUIR ESTA PÁGINA:
+https://www.mixmods.com.br/2021/09/primeiros-passos-para-montar-um-gta-modificado/
+Lá há mais mods importantes e boas práticas de como modificar o GTA.
+
+
+Periodicamente, visite esta página para ver se lançou uma nova versão desse pack com mods atualizados:
+https://www.mixmods.com.br/2019/06/sa-essentials-pack/
+É muito importante sempre ter as mais recentes versões destes mods para corrigir problemas, ter coisas novas, poder instalar mods novos etc.
+
+
+Originalmente o Silent's ASI Loader vem com uma pasta "scripts" mas pouca gente instala .asi nela, preferem instalar no ModLoader para ter melhor controle.
+Se você quiser, basta criar uma pasta chamada "scripts" na pasta do jogo e instalar os mods ASI nela.
+
+
+Caso seu PC seja muito fraco, o "Windowed Mode" pode causar lag, pois ele conecta a janela do jogo à desktop e portanto força vsync. Mas ele corrige bugs ao fechar e minimizar o jogo.
+
+
+Pack: 01/10/26 (DD/MM/YY)
+--------------------
+
+
+====   MixMods.com.br                ====
+====   fb.com/FamiliaMixMods         ====
+====   youtube.com/JuniorDjjrMixMods ====
+

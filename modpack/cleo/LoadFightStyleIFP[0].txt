@@ -1,0 +1,52 @@
+{$CLEO .cs}
+
+0000: NOP
+
+// 1. Aguarda o jogador entrar no mapa (spawn)
+:WAIT_SPAWN
+wait 500
+if
+    0256:   player $PLAYER_CHAR defined
+jf @WAIT_SPAWN
+
+wait 1500
+
+// 2. Verifica no CAnimManager (0x004D3940) se o bloco "FIGHTSTYLE" existe
+//    Evita o crash 0x0048C3A9 caso FIGHTSTYLE.ifp nao esteja em SAMP\custom.img
+0AA7: call_function 0x004D3940 num_params 1 pop 1 "FIGHTSTYLE" 0@
+if
+    0029:   0@ >= 0
+jf @MISSING_IFP
+
+// 3. Solicita o carregamento do FIGHTSTYLE.ifp na memoria
+0006: 1@ = 0
+
+:LOAD_IFP
+04ED: load_animation "FIGHTSTYLE"
+
+:WAIT_LOAD
+wait 250
+if
+    04EE:   animation "FIGHTSTYLE" loaded
+jf @CHECK_TIMEOUT
+
+0ACD: show_text_highpriority "~g~[ANIM] FIGHTSTYLE.ifp carregado!" time 3000
+jump @KEEP_ALIVE
+
+:CHECK_TIMEOUT
+000A: 1@ += 1
+if
+    0029:   1@ >= 20
+jf @LOAD_IFP
+
+0ACD: show_text_highpriority "~y~[ANIM] Tempo esgotado ao carregar FIGHTSTYLE.ifp" time 4000
+0A93: end_custom_thread
+
+:MISSING_IFP
+0ACD: show_text_highpriority "~r~[ANIM] FIGHTSTYLE.ifp nao encontrado em SAMP/custom.img!" time 5000
+0A93: end_custom_thread
+
+// 4. Mantem a thread ativa para o jogo nao descarregar as animacoes
+:KEEP_ALIVE
+wait 10000
+jump @KEEP_ALIVE
