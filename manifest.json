@@ -1,0 +1,1379 @@
+{
+  "server_name": "One Piece / Naruto RP - BUILD 01",
+  "files": [
+    {
+      "path": "$fastman92limitAdjuster.asi",
+      "sha256": "841255ab85e40ee60eb490c4fd118863445b8cb82b87b39325a9402b152e18cb",
+      "size": 11247616,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/$fastman92limitAdjuster.asi"
+    },
+    {
+      "path": "$fastman92limitAdjuster.exp",
+      "sha256": "45011fa86a00bc893122b953aa5eeb42fb7d0ef109e8d7aecd8f50ec7af65735",
+      "size": 5030,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/$fastman92limitAdjuster.exp"
+    },
+    {
+      "path": "$fastman92limitAdjuster.lib",
+      "sha256": "c08e09bbff5e784dd3e016cc9563a20123a29b73d71ee224b8ec6926cb473b27",
+      "size": 9270,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/$fastman92limitAdjuster.lib"
+    },
+    {
+      "path": "arvore.txt",
+      "sha256": "38044097eed18e151207b06db1f25a4c2860e244333bd75a306e848bccf29854",
+      "size": 26984,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/arvore.txt"
+    },
+    {
+      "path": "bass.dll",
+      "sha256": "3f04620d6627abe5c3b4747faf26603ab7a006c81b2021ab4689bdd7033bb4cd",
+      "size": 92216,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/bass.dll"
+    },
+    {
+      "path": "By Thirore.txt",
+      "sha256": "8325c0f9d28b6592cd1127e96c0a982a39003c55f9bb5ea6752f3f27534a7e53",
+      "size": 69,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/By Thirore.txt"
+    },
+    {
+      "path": "CLEO.asi",
+      "sha256": "748ea0b36a1580652146c8b443066bdd81ef14556431805b2102f0f1f44caa08",
+      "size": 325120,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/CLEO.asi"
+    },
+    {
+      "path": "cleo.log",
+      "sha256": "9247b181403e6ea0c3fc9e82ed02831b9982a91b0280bd40a8579bde31d7c2af",
+      "size": 3751,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/cleo.log"
+    },
+    {
+      "path": "CrashInfo.ini",
+      "sha256": "b611bdbf9254a362308379f58305711a637cad0138475f17c86dbe64638e7805",
+      "size": 567,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/CrashInfo.ini"
+    },
+    {
+      "path": "CrashInfo.SA.asi",
+      "sha256": "62b4e68d78ed9d420384d54ebb843a90163e85d132e044f6a951efa23a8f7441",
+      "size": 458752,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/CrashInfo.SA.asi"
+    },
+    {
+      "path": "CrashList.txt",
+      "sha256": "0f28a2654b75b3f83225762485c88f7a5d1a015b0311f04ee513ef42a2c9d3f2",
+      "size": 142561,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/CrashList.txt"
+    },
+    {
+      "path": "DllTricks.dll",
+      "sha256": "c0b0233dc7fd149e03b8aa70a5797430e06e4799a88e741632e03338882f9c40",
+      "size": 33792,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/DllTricks.dll"
+    },
+    {
+      "path": "eax.dll",
+      "sha256": "b2da4f1e47ef8054c8390ead0b97d1fbb0c547245b79b8861cfa92ce9ef153fb",
+      "size": 188416,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/eax.dll"
+    },
+    {
+      "path": "Essentials (Leiame - PT).txt",
+      "sha256": "8c32d9be24a9b8ec7734314a2be5b9f2041af9ef5acc7c3604b36c3ed0529d9e",
+      "size": 2642,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/Essentials (Leiame - PT).txt"
+    },
+    {
+      "path": "Essentials (Readme - EN).txt",
+      "sha256": "599d5366ece5e8e19c9c9042d89b204daadfe7c54990e1f2ac800994b5ee4f23",
+      "size": 2606,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/Essentials (Readme - EN).txt"
+    },
+    {
+      "path": "Essentials Pack.url",
+      "sha256": "09f3856d9adecaf65ae0c8890995f123e2199c1caec7930ca1db78cd345e24fc",
+      "size": 154,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/Essentials Pack.url"
+    },
+    {
+      "path": "fastman92limitAdjuster.log",
+      "sha256": "09d6d68ef7a73f540866e2eba57ff11b4bf08f7e4d48c4596f293116006946cd",
+      "size": 1422,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/fastman92limitAdjuster.log"
+    },
+    {
+      "path": "fastman92limitAdjuster_GTASA.ini",
+      "sha256": "82f92473eef5c7cd3291f9d6504a1ed88e882471b71488f57c2047ad5304bfa7",
+      "size": 16368,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/fastman92limitAdjuster_GTASA.ini"
+    },
+    {
+      "path": "Fix dependencies (Redistributables, DirectX etc).url",
+      "sha256": "36bafa03450ae93c4cc04f6dbf4fd0bfca2ff86125cf2ad3e24dad93ad50515b",
+      "size": 167,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/Fix dependencies (Redistributables, DirectX etc).url"
+    },
+    {
+      "path": "gtaweap3.ttf",
+      "sha256": "086dc4351bf1056d80a73168440ffe4261831bde992e5134902b9bae017dcbe9",
+      "size": 103552,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/gtaweap3.ttf"
+    },
+    {
+      "path": "gta_sa.exe",
+      "sha256": "f01a00ce950fa40ca1ed59df0e789848c6edcf6405456274965885d0929343ac",
+      "size": 14383616,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/gta_sa.exe"
+    },
+    {
+      "path": "gta_sa.pdb",
+      "sha256": "06026c84b595fbee16737b0c095abba85206a8dc2ae9618cb9d870620370eed4",
+      "size": 1998848,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/gta_sa.pdb"
+    },
+    {
+      "path": "III.VC.SA.LimitAdjuster.asi",
+      "sha256": "6ff7a125db2b7740ecbab3b1746c664a573090a4cb454b7413e44e5cfa8b23d9",
+      "size": 402944,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/III.VC.SA.LimitAdjuster.asi"
+    },
+    {
+      "path": "III.VC.SA.LimitAdjuster.ini",
+      "sha256": "63909c6da98e515fde637e5c85aea7b673a098ecd0d98ef28ac77fed0c31dad0",
+      "size": 8214,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/III.VC.SA.LimitAdjuster.ini"
+    },
+    {
+      "path": "libcurl.dll",
+      "sha256": "965f1e478aeb607cb92a0a1038136a5959cbcb5b78ab9be749c85f3790c245fd",
+      "size": 426496,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/libcurl.dll"
+    },
+    {
+      "path": "MinHook.x86.dll",
+      "sha256": "1524fedc94de76295196f1efaa9380a77f743551fe51bcf942c14be32519d585",
+      "size": 14848,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/MinHook.x86.dll"
+    },
+    {
+      "path": "modloader.asi",
+      "sha256": "64924c98bdd76b480db2a71a3cda7297620e78307f2cf3b9fe433d80807faa26",
+      "size": 673280,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader.asi"
+    },
+    {
+      "path": "mouse.png",
+      "sha256": "2bbcaf4629f9077bcdf847f912cbe76d20c4428d710bcf76211ead1dccbd08f1",
+      "size": 784,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/mouse.png"
+    },
+    {
+      "path": "ogg.dll",
+      "sha256": "4a4f65427e016b3c5ae0d2517a69db5f1cdc7a43d2c0a7957e8da5d6f378f063",
+      "size": 36864,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/ogg.dll"
+    },
+    {
+      "path": "rcon.exe",
+      "sha256": "19f0d6d844f6f14856e3ea88853202b6310edc4726eb0c803710b67f641e596f",
+      "size": 36864,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/rcon.exe"
+    },
+    {
+      "path": "samp-license.txt",
+      "sha256": "86f15a4376971e08eafaca58b750a8874e1b54ae851122244a0f9343f59f768e",
+      "size": 5372,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/samp-license.txt"
+    },
+    {
+      "path": "samp.dll",
+      "sha256": "bccdb297464bd382625635be25585df07a8fa6668bc0015650708e3eb4ffcd4b",
+      "size": 1466368,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/samp.dll"
+    },
+    {
+      "path": "samp.exe",
+      "sha256": "b21351fbcd10ffa0f47a453bc2d193cc820919dba7240cdda7a32c21bb21fb14",
+      "size": 413696,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/samp.exe"
+    },
+    {
+      "path": "samp.saa",
+      "sha256": "596895c61a70f558a9ad6b9b44cb5c9ac4b374e95ee2266ac9c88585898f8ae7",
+      "size": 2689408,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/samp.saa"
+    },
+    {
+      "path": "sampaux3.ttf",
+      "sha256": "3adfe84498e8951e61ece57ad08de21b95d162697517291564ae6ef3a8790c1b",
+      "size": 11544,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/sampaux3.ttf"
+    },
+    {
+      "path": "sampgui.png",
+      "sha256": "8bd41399b3ff22b7d497f3f31d39caa67a10e6b91d47bdfbe35e963894c22c4d",
+      "size": 14091,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/sampgui.png"
+    },
+    {
+      "path": "SAMPUninstall.exe",
+      "sha256": "73e663030b5d846af1f8f90b308970f2894918aba4fff8d031dd32fd59363c3e",
+      "size": 57679,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/SAMPUninstall.exe"
+    },
+    {
+      "path": "samp_debug.exe",
+      "sha256": "f64d11680442cea5940614177b5ecff866e1e45c07a95cd5564327a94e8101d3",
+      "size": 147456,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/samp_debug.exe"
+    },
+    {
+      "path": "stream.ini",
+      "sha256": "e5b4ac3e7797a271660a091bdc0e4663beedcab43acaee2473086ca8f925a148",
+      "size": 197,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/stream.ini"
+    },
+    {
+      "path": "vorbis.dll",
+      "sha256": "fefda850b69e007fceba644483c7616bc07e9f177fc634fb74e114f0d15b0db0",
+      "size": 1060864,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/vorbis.dll"
+    },
+    {
+      "path": "vorbisFile.dll",
+      "sha256": "bdcf32fc3961eebffb4104327ca1396daf1cbd5e736930ed247836035148dafc",
+      "size": 19968,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/vorbisFile.dll"
+    },
+    {
+      "path": "vorbisHooked.dll",
+      "sha256": "a08923479000cec366967fb8259e0920b7aa18859722c7dda1415726bed4774f",
+      "size": 65536,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/vorbisHooked.dll"
+    },
+    {
+      "path": "zlib1.dll",
+      "sha256": "ce537185e0912f7603563bc146b656baacda5b8486baef12934324512de2b930",
+      "size": 74752,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/zlib1.dll"
+    },
+    {
+      "path": "_noDEP.asi",
+      "sha256": "a7e42a3a7a566ff0e1d45ea605ab5fe67a9b73da7569632a12eb10dba6f5dc93",
+      "size": 69632,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/_noDEP.asi"
+    },
+    {
+      "path": "anim/ped.ifp",
+      "sha256": "afe1f63e23e0b4d072e1642a8f13997b2662922fcf2cba9ba7cacc5cedc190cf",
+      "size": 3474944,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/anim/ped.ifp"
+    },
+    {
+      "path": "cleo/CLEO+.cleo",
+      "sha256": "ff4d164f13f2c6be32d28c93c713ee4c7ee44065fe70ec972cf0b483cf5f642d",
+      "size": 661288,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/cleo/CLEO+.cleo"
+    },
+    {
+      "path": "cleo/FileSystemOperations.cleo",
+      "sha256": "b7b80bc1aad995e7643127a978dfb56bda7fe02ab54879327cfa7baca71bcddf",
+      "size": 98304,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/cleo/FileSystemOperations.cleo"
+    },
+    {
+      "path": "cleo/IniFiles.cleo",
+      "sha256": "d9ddde713211eb1341ec7181d0b2d7e487e8c816ced7afadee5d50ef3f37d168",
+      "size": 110080,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/cleo/IniFiles.cleo"
+    },
+    {
+      "path": "cleo/IntOperations.cleo",
+      "sha256": "5897bcd19ac9097f3b730c091623c556a176c82af4f97e3a2c483f62f4819f4f",
+      "size": 76800,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/cleo/IntOperations.cleo"
+    },
+    {
+      "path": "cleo/LoadFightStyleIFP.cs",
+      "sha256": "6f5edc21fd3d4e8ecb7e1073af2f4de6faf967c50f022d0b94e5675fb7d0c87c",
+      "size": 1595,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/cleo/LoadFightStyleIFP.cs"
+    },
+    {
+      "path": "cleo/LoadFightStyleIFP.txt",
+      "sha256": "7108c3f6f15d12a47cc0497a139bf80b15f1e97f02d309fbb81f2e2491c159eb",
+      "size": 1153,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/cleo/LoadFightStyleIFP.txt"
+    },
+    {
+      "path": "cleo/LoadFightStyleIFP[0].txt",
+      "sha256": "da2c24c6faffb2d75a993f59fc384776afca1ff1d10a215a8cdd25a7244fc0f3",
+      "size": 1204,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/cleo/LoadFightStyleIFP[0].txt"
+    },
+    {
+      "path": "models/effects.fxp",
+      "sha256": "23000555e825e31f92aac477eacd11e9e87cbb525504862433a8f5e879d08eb4",
+      "size": 616708,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/effects.fxp"
+    },
+    {
+      "path": "models/effectsPC.txd",
+      "sha256": "a2f11535f09e7645372b78c439aad44b6ab5c2ec4c1a85cb3d497bfe81faf0d9",
+      "size": 407080,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/effectsPC.txd"
+    },
+    {
+      "path": "models/fonts.txd",
+      "sha256": "5ca77cddb15f96de29b3786cb5620492dbc310d29af2d1374e644d74f1a61cbf",
+      "size": 524584,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/fonts.txd"
+    },
+    {
+      "path": "models/fronten1.txd",
+      "sha256": "9d64c08f416c628b99009677eb1250aebf5723e1b3cafad183b08213695cb2af",
+      "size": 108200,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/fronten1.txd"
+    },
+    {
+      "path": "models/fronten2.txd",
+      "sha256": "426d50375dd08be14ae7ea964fe994110f0d13d1055d32b3eaba8c8c88787472",
+      "size": 984104,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/fronten2.txd"
+    },
+    {
+      "path": "models/fronten3.txd",
+      "sha256": "7032f7e4603a397a142d6887dc9601fbdb614e419f5afd8d75f1cca5c1c567b8",
+      "size": 9512,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/fronten3.txd"
+    },
+    {
+      "path": "models/fronten_pc.txd",
+      "sha256": "042139b4228d57daac2fe4f0a6e30c0ac9ed4324e875e3dde82aa9e62e0392d5",
+      "size": 2344,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/fronten_pc.txd"
+    },
+    {
+      "path": "models/hud.txd",
+      "sha256": "de3d9f867ccd3a7cc7d35f1cb6c43659d8abec7cbd68991f09dd30b872aab4f2",
+      "size": 51624,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/hud.txd"
+    },
+    {
+      "path": "models/misc.txd",
+      "sha256": "72a542baf687e9ee97b2b906a434c98c95b5ba08f908f846fccdc0b327e1aaaa",
+      "size": 23976,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/misc.txd"
+    },
+    {
+      "path": "models/particle.txd",
+      "sha256": "307f1e9c6d8f842c01bcc8d0fb406d1012072aa65d7e9a7d1144edc09cad44fd",
+      "size": 650536,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/particle.txd"
+    },
+    {
+      "path": "models/pcbtns.txd",
+      "sha256": "9b8349ec2b29df9fd92a7f102e1ec0adc92397e3d0f08a1adada391733a83689",
+      "size": 4648,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/pcbtns.txd"
+    },
+    {
+      "path": "models/settings.ini",
+      "sha256": "91dbaf0978446eb9debeb9b5561ee49734d0d68914a94889469dae8e4812d970",
+      "size": 330,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/settings.ini"
+    },
+    {
+      "path": "models/coll/peds.col",
+      "sha256": "d6faa88b9227e6f6fe286f69cfd8d7348229bda267b21125b7daea4d3dd23d10",
+      "size": 21477,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/coll/peds.col"
+    },
+    {
+      "path": "models/coll/vehicles.col",
+      "sha256": "4b6fa3aacf7d8be7aabf2e7048b5d7bd9bc89991b13f4f3d7334047a4f5359cf",
+      "size": 1096,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/coll/vehicles.col"
+    },
+    {
+      "path": "models/coll/weapons.col",
+      "sha256": "389a5656e0496486e1c546e1e8ffd5399c1563c717f8238dcfdee3b6756903e6",
+      "size": 560,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/coll/weapons.col"
+    },
+    {
+      "path": "models/generic/air_vlo.DFF",
+      "sha256": "e992428a9b9f256eaf1d59b0a43862ce3d734f43e2b95c2897409644a4c2933d",
+      "size": 7100,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/generic/air_vlo.DFF"
+    },
+    {
+      "path": "models/generic/arrow.DFF",
+      "sha256": "c49c2c695225e7d722acdd0066156f6e22ef47e40a82f3be1b579704af501388",
+      "size": 4849,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/generic/arrow.DFF"
+    },
+    {
+      "path": "models/generic/hoop.dff",
+      "sha256": "b393449e429aa5a1ab5bba81707035153c5a3743041a4b4c2ad8212e07699ef5",
+      "size": 3701,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/generic/hoop.dff"
+    },
+    {
+      "path": "models/generic/vehicle.txd",
+      "sha256": "71f6557a304e49521c44f8111736f69bd958b84477e8296403975c03824e951f",
+      "size": 1360296,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/generic/vehicle.txd"
+    },
+    {
+      "path": "models/generic/wheels.DFF",
+      "sha256": "5d5fab1336f6d35a64d10082fe98a4f9e220f36b12d82cb2b177dc755c762539",
+      "size": 129843,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/generic/wheels.DFF"
+    },
+    {
+      "path": "models/generic/wheels.txd",
+      "sha256": "5167ad31c2b13ac502c829a6b7c544c28a38e974ec278e0c6f24585bcacc4a78",
+      "size": 23976,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/generic/wheels.txd"
+    },
+    {
+      "path": "models/generic/zonecylb.DFF",
+      "sha256": "6603e892e35a1a2f3d7336ad2a0cfbea4952b4e0deaff15903b869522a5f92ce",
+      "size": 2260,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/generic/zonecylb.DFF"
+    },
+    {
+      "path": "models/grass/grass0_1.dff",
+      "sha256": "6dbf7bd3cb0047d3dd35bbbc0a9829b56cc6f0edd81eb886fbb907e0705f9049",
+      "size": 1596,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass0_1.dff"
+    },
+    {
+      "path": "models/grass/grass0_2.dff",
+      "sha256": "61edc4446ccee5ea9cb55ac8b572abb541a23ebdd69ca509c2190e97fd0fb37e",
+      "size": 1596,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass0_2.dff"
+    },
+    {
+      "path": "models/grass/grass0_3.dff",
+      "sha256": "11bbfc04b755576bebd266c05a8ea2aca96fcc09f19999ba8b292813eb66df08",
+      "size": 1600,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass0_3.dff"
+    },
+    {
+      "path": "models/grass/grass0_4.dff",
+      "sha256": "97754167c1bb12ca7da5b781c1cd09e3e490d77f710e8cf2a4a82638a15256e9",
+      "size": 1601,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass0_4.dff"
+    },
+    {
+      "path": "models/grass/grass1_1.dff",
+      "sha256": "ae0d950738f9abb5d327c413a62a76479a1d686b090d7ba84e51542cc98e264c",
+      "size": 1981,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass1_1.dff"
+    },
+    {
+      "path": "models/grass/grass1_2.dff",
+      "sha256": "ae0d950738f9abb5d327c413a62a76479a1d686b090d7ba84e51542cc98e264c",
+      "size": 1981,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass1_2.dff"
+    },
+    {
+      "path": "models/grass/grass1_3.dff",
+      "sha256": "ae0d950738f9abb5d327c413a62a76479a1d686b090d7ba84e51542cc98e264c",
+      "size": 1981,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass1_3.dff"
+    },
+    {
+      "path": "models/grass/grass1_4.dff",
+      "sha256": "ae0d950738f9abb5d327c413a62a76479a1d686b090d7ba84e51542cc98e264c",
+      "size": 1981,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass1_4.dff"
+    },
+    {
+      "path": "models/grass/grass2_1.dff",
+      "sha256": "ae0d950738f9abb5d327c413a62a76479a1d686b090d7ba84e51542cc98e264c",
+      "size": 1981,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass2_1.dff"
+    },
+    {
+      "path": "models/grass/grass2_2.dff",
+      "sha256": "ae0d950738f9abb5d327c413a62a76479a1d686b090d7ba84e51542cc98e264c",
+      "size": 1981,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass2_2.dff"
+    },
+    {
+      "path": "models/grass/grass2_3.dff",
+      "sha256": "ae0d950738f9abb5d327c413a62a76479a1d686b090d7ba84e51542cc98e264c",
+      "size": 1981,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass2_3.dff"
+    },
+    {
+      "path": "models/grass/grass2_4.dff",
+      "sha256": "ae0d950738f9abb5d327c413a62a76479a1d686b090d7ba84e51542cc98e264c",
+      "size": 1981,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass2_4.dff"
+    },
+    {
+      "path": "models/grass/grass3_1.dff",
+      "sha256": "ae0d950738f9abb5d327c413a62a76479a1d686b090d7ba84e51542cc98e264c",
+      "size": 1981,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass3_1.dff"
+    },
+    {
+      "path": "models/grass/grass3_2.dff",
+      "sha256": "ae0d950738f9abb5d327c413a62a76479a1d686b090d7ba84e51542cc98e264c",
+      "size": 1981,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass3_2.dff"
+    },
+    {
+      "path": "models/grass/grass3_3.dff",
+      "sha256": "ae0d950738f9abb5d327c413a62a76479a1d686b090d7ba84e51542cc98e264c",
+      "size": 1981,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass3_3.dff"
+    },
+    {
+      "path": "models/grass/grass3_4.dff",
+      "sha256": "ae0d950738f9abb5d327c413a62a76479a1d686b090d7ba84e51542cc98e264c",
+      "size": 1981,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/grass3_4.dff"
+    },
+    {
+      "path": "models/grass/plant1.dff",
+      "sha256": "fb07d65f05f997d366d926f5c7609fde28ef293d4adbe1c9f3288486476c6f55",
+      "size": 2072,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/plant1.dff"
+    },
+    {
+      "path": "models/grass/plant1.txd",
+      "sha256": "68feced6f3e905da93881f222fcd77c7dbc59d384686d542a30b87b42092e494",
+      "size": 42152,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/grass/plant1.txd"
+    },
+    {
+      "path": "models/txd/intro1.txd",
+      "sha256": "f1889db182a8f69e6b43dcd3709381fd15bcc6338cfe2ad9206aaab672bdde4d",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/intro1.txd"
+    },
+    {
+      "path": "models/txd/intro2.txd",
+      "sha256": "2e7b8a9ef73932dd8446288d021a1e311ec40e50e6bcb1d96c8e96e7915a3c36",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/intro2.txd"
+    },
+    {
+      "path": "models/txd/INTRO3.TXD",
+      "sha256": "800ffcbcc5267d27126d3d54241c48e6168d275aa9372cb700388c0d3e3b8733",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/INTRO3.TXD"
+    },
+    {
+      "path": "models/txd/intro4.txd",
+      "sha256": "890edfb64d889c273cd6001c06313c222d3a4ecc72e448b5d52c3807e78fa2ae",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/intro4.txd"
+    },
+    {
+      "path": "models/txd/LD_BEAT.txd",
+      "sha256": "3a5ae6968726bb0565fd5ad9bc19b3779d36b4104fa6c238893a76da95eef528",
+      "size": 22312,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_BEAT.txd"
+    },
+    {
+      "path": "models/txd/LD_BUM.txd",
+      "sha256": "c4585d209d6a80426f607dc36a8de92ae650982915b8c74a1409b016852a7150",
+      "size": 16816,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_BUM.txd"
+    },
+    {
+      "path": "models/txd/LD_CARD.txd",
+      "sha256": "fb96e3e0f956a34d5e021c1e93ba6bd33cd1f0bcddfc85ebbfa4326819cf6fad",
+      "size": 441000,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_CARD.txd"
+    },
+    {
+      "path": "models/txd/LD_CHAT.txd",
+      "sha256": "a3b2d6c1d984034b2cb1003ad81736df943d2c2f86f7bb1aea690beceba7ff7b",
+      "size": 5928,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_CHAT.txd"
+    },
+    {
+      "path": "models/txd/LD_DRV.txd",
+      "sha256": "2c3c2167a5e2ceba18229ec73670a6c3f1d629eb65602c65429107b4fb1afd2d",
+      "size": 258096,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_DRV.txd"
+    },
+    {
+      "path": "models/txd/LD_DUAL.txd",
+      "sha256": "fa8f69e3464a3cec0d51113173c44a300d3a1ddda98da09ca153f83bfc011785",
+      "size": 186312,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_DUAL.txd"
+    },
+    {
+      "path": "models/txd/ld_grav.txd",
+      "sha256": "f4141bff49ca4bc9cb1283b030a2044f3095e043647889c97fc14c2ce073a5a7",
+      "size": 262440,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/ld_grav.txd"
+    },
+    {
+      "path": "models/txd/LD_NONE.txd",
+      "sha256": "6e256a70f3ca4652766b5c466d92043bbb25b4611136ba54756a67b0b6fbffbe",
+      "size": 113864,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_NONE.txd"
+    },
+    {
+      "path": "models/txd/LD_OTB.txd",
+      "sha256": "8477e90baf6ee8dc638a3ef8817b5514db6683030d52b83db3c50fb0c025f85b",
+      "size": 605368,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_OTB.txd"
+    },
+    {
+      "path": "models/txd/LD_OTB2.txd",
+      "sha256": "f7eb78ef352f7146b1749e85d6c4d1936a910c1aaf4a86c6942594cead6a2641",
+      "size": 198056,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_OTB2.txd"
+    },
+    {
+      "path": "models/txd/LD_PLAN.txd",
+      "sha256": "e522d021f8891689404814670d033d29eaca8a9561c8264b63d463ba9b85b4a5",
+      "size": 84528,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_PLAN.txd"
+    },
+    {
+      "path": "models/txd/LD_POKE.txd",
+      "sha256": "f73bad52fd697047ae0544ddc8390db8cdc2c47026650e0a77631b1c71d65f61",
+      "size": 480936,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_POKE.txd"
+    },
+    {
+      "path": "models/txd/LD_POOL.txd",
+      "sha256": "e0d87af9154478cd66edd4f36feaf099d849655fe3bf39cab65f81f934ef1c86",
+      "size": 9000,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_POOL.txd"
+    },
+    {
+      "path": "models/txd/LD_RACE.txd",
+      "sha256": "4c2a4eb5b5a95d54e54ff94c6ba63d1d62492b6db2da8f6d096874ace104678c",
+      "size": 427688,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_RACE.txd"
+    },
+    {
+      "path": "models/txd/LD_RCE1.txd",
+      "sha256": "a6c338db957cfb8584aa18c73ee29a81d48d90412745ce451d07efe7a9935af7",
+      "size": 197416,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_RCE1.txd"
+    },
+    {
+      "path": "models/txd/LD_RCE2.txd",
+      "sha256": "4afb003eab1a3491a0743372152802fd30d57d1b3134d8f52affb620f3d41ebe",
+      "size": 197416,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_RCE2.txd"
+    },
+    {
+      "path": "models/txd/LD_RCE3.txd",
+      "sha256": "ce07ba6d83f7ffa479febbab8654befa33a9ad8698a469e47c65676598b6a586",
+      "size": 197416,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_RCE3.txd"
+    },
+    {
+      "path": "models/txd/LD_RCE4.txd",
+      "sha256": "c211ab08aacc4d5838b9ff122707b8fd53de8f339be98596761bc555df6621f9",
+      "size": 197416,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_RCE4.txd"
+    },
+    {
+      "path": "models/txd/LD_RCE5.txd",
+      "sha256": "738c4f52c6119a5b9dbf5c7b73b3d3d3af9bd4e608e2ccfa596647f277d5ce27",
+      "size": 32936,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_RCE5.txd"
+    },
+    {
+      "path": "models/txd/LD_ROUL.txd",
+      "sha256": "19a583d2a4baed63189745c9deb7cbb72ef09de735178150615d0b716fb4a76c",
+      "size": 6568,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_ROUL.txd"
+    },
+    {
+      "path": "models/txd/ld_shtr.txd",
+      "sha256": "e30327864e16d8c3c42f953dc69fd4ac593fcaf97e20f139e780e5143ef43934",
+      "size": 277544,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/ld_shtr.txd"
+    },
+    {
+      "path": "models/txd/LD_SLOT.txd",
+      "sha256": "5be3cd59265b9310aa5c86c67abcdd24c9e2fdbb2c3db63ad7ff686b3d877182",
+      "size": 13096,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_SLOT.txd"
+    },
+    {
+      "path": "models/txd/LD_SPAC.txd",
+      "sha256": "89f5837f9bc52f6a616b56e41b057a4870d0398491394c793aa817692215fce1",
+      "size": 186312,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_SPAC.txd"
+    },
+    {
+      "path": "models/txd/LD_TATT.txd",
+      "sha256": "fc1d56c1f30258475a6636dfcd7a95e25fbb9547295583377b0923f6dd97895f",
+      "size": 104488,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LD_TATT.txd"
+    },
+    {
+      "path": "models/txd/load0uk.txd",
+      "sha256": "02144241532d782848b4c5b3d832b72363370184dad69f56825461f8787ad347",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/load0uk.txd"
+    },
+    {
+      "path": "models/txd/loadsc0.txd",
+      "sha256": "0abd9f536bf4d758d856cedefafcf9e43f2464017338140b19c54da3c7346b42",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc0.txd"
+    },
+    {
+      "path": "models/txd/loadsc1.txd",
+      "sha256": "f6847156bdea69381f5a8228c396721cc9f511a67a9bfbdf7edaa1225c8ad653",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc1.txd"
+    },
+    {
+      "path": "models/txd/loadsc10.txd",
+      "sha256": "8cb5e8b2db2a2cccf5d33ec103ee05f6d7309389520ce648150884136dd762e8",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc10.txd"
+    },
+    {
+      "path": "models/txd/loadsc11.txd",
+      "sha256": "fdb1ecb7d70368686231703613f412f6ae6a573fe61f7f7b431973ccfb7a11d1",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc11.txd"
+    },
+    {
+      "path": "models/txd/loadsc12.txd",
+      "sha256": "c8a98dabd0cd2e7eb774c821dcdbd45630e4d3b9e5334cf7360f98a3fbc4eee7",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc12.txd"
+    },
+    {
+      "path": "models/txd/loadsc13.txd",
+      "sha256": "fd3f9ef480bcad52389be39626db0e0d8c833cb8b8801cff051c9eea362a7b7e",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc13.txd"
+    },
+    {
+      "path": "models/txd/loadsc14.txd",
+      "sha256": "f2989161708b144f589f03b31ba98d9c627908c4bb99fbb21e1189726383dd76",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc14.txd"
+    },
+    {
+      "path": "models/txd/loadsc2.txd",
+      "sha256": "89a1875ccf90d1a58a73996b40ada9c8daa143bba95ddd082a110d04b8c4f945",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc2.txd"
+    },
+    {
+      "path": "models/txd/loadsc3.txd",
+      "sha256": "dacf08bf12bdb7dd7ad5b96f6f6ddd2ff250987a3298b6c699e4b7aa97f34abe",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc3.txd"
+    },
+    {
+      "path": "models/txd/loadsc4.txd",
+      "sha256": "6b4204a091da56ff95f0e2a5750cf857f8dfc63f61bc8beb2b1ce5587a3bdac2",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc4.txd"
+    },
+    {
+      "path": "models/txd/loadsc5.txd",
+      "sha256": "5a68c26c5c1f76e656242612b0d23322d877df453c472b30d40a8be8619feef4",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc5.txd"
+    },
+    {
+      "path": "models/txd/loadsc6.txd",
+      "sha256": "fcbb3f9d5df8983d7d36158de1562092fc9dc0291b56a0ff22ac4cc25572c7e0",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc6.txd"
+    },
+    {
+      "path": "models/txd/loadsc7.txd",
+      "sha256": "e285c3641e20cacfeba5dee1f5edb044751d09f884e858c1d3e31c2589bb1a8e",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc7.txd"
+    },
+    {
+      "path": "models/txd/loadsc8.txd",
+      "sha256": "e8e5432ea450617568258a5b6f19195b65c161a6073a8871c4041a61e84d5a92",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc8.txd"
+    },
+    {
+      "path": "models/txd/loadsc9.txd",
+      "sha256": "8610ffe789c1acf87f0760e0a5c4d84b44096e54673b25797cd0c564a796cf56",
+      "size": 131240,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/loadsc9.txd"
+    },
+    {
+      "path": "models/txd/LOADSCS.txd",
+      "sha256": "e1eeaa9f1960207d2b70a9342c4f8eb95ae29fa0da66570cc10546b470ee1c3c",
+      "size": 3279272,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LOADSCS.txd"
+    },
+    {
+      "path": "models/txd/LOADSUK.txd",
+      "sha256": "97582ba0fee4226419eaad5d37cd718b3b8837b6788ce9dfd8fe05f104658255",
+      "size": 1968040,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/LOADSUK.txd"
+    },
+    {
+      "path": "models/txd/outro.txd",
+      "sha256": "c7fe54f2f2ea2ee5e452db5882f7c2c6a628925cbfbb8dbbeef030cbfa736f04",
+      "size": 263336,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/outro.txd"
+    },
+    {
+      "path": "models/txd/splash1.txd",
+      "sha256": "0774ce2e618fcac2f284983a3e2a4b929689082c0986d610bcd11478dc453146",
+      "size": 65704,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/splash1.txd"
+    },
+    {
+      "path": "models/txd/splash2.txd",
+      "sha256": "15c1be66f2588ea0112a7687796c0e6b3e0e1dad9b71826389ed4b5873622a91",
+      "size": 65704,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/splash2.txd"
+    },
+    {
+      "path": "models/txd/splash3.txd",
+      "sha256": "842f5e7cf0c8e1b47c4baac45ea9f283224c3825c95be30468b4055cb70ef233",
+      "size": 40,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/models/txd/splash3.txd"
+    },
+    {
+      "path": "modloader/modloader.ini",
+      "sha256": "7dced0ef10404a41918502e20de7a13c97857d0c8de6df64e6bf76217c9d61de",
+      "size": 1230,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/modloader.ini"
+    },
+    {
+      "path": "modloader/modloader.log",
+      "sha256": "c25723616d1b6782f1d6286198194ba60fddfd71b349662163d208f4f0bf28be",
+      "size": 18452,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/modloader.log"
+    },
+    {
+      "path": "modloader/.data/CHANGELOG.md",
+      "sha256": "c658dc51a6915e8263c5b009f4a5126ec0459753fe9fba3659ada87f01601ee8",
+      "size": 13035,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/CHANGELOG.md"
+    },
+    {
+      "path": "modloader/.data/Command Line Arguments.md",
+      "sha256": "4666450ff83a215caf6cdc22021df7cd24b488e1c707ccd0fbd2b4cad19f560e",
+      "size": 1187,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/Command Line Arguments.md"
+    },
+    {
+      "path": "modloader/.data/config.ini",
+      "sha256": "8d0ad9d6ba4362d270b0d8604d9865cee8ffa185415499327ddd075567a33ebf",
+      "size": 977,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/config.ini"
+    },
+    {
+      "path": "modloader/.data/config.ini.0",
+      "sha256": "8d0ad9d6ba4362d270b0d8604d9865cee8ffa185415499327ddd075567a33ebf",
+      "size": 977,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/config.ini.0"
+    },
+    {
+      "path": "modloader/.data/Leia-me.md",
+      "sha256": "f846687faf463bc42f21053efc565b6ad3a52d4dc39d7bfc36d5219d3bc04ccc",
+      "size": 3717,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/Leia-me.md"
+    },
+    {
+      "path": "modloader/.data/LICENSE",
+      "sha256": "fdd80441e323a3ef4df8e47673b1e4cb4a90b54eb3ac0478dad1e69ab19c2d76",
+      "size": 1135,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/LICENSE"
+    },
+    {
+      "path": "modloader/.data/modloader.ini.0",
+      "sha256": "4a4f8fc15a496a5e39a9bf3b617685a29e8c7b326a6565514b2d63e5effd8695",
+      "size": 1228,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/modloader.ini.0"
+    },
+    {
+      "path": "modloader/.data/plugins.ini.0",
+      "sha256": "2d534da354961d3c285e8cf11545476efd276ccb1d8b314f5f2659185f9c9bdb",
+      "size": 592,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins.ini.0"
+    },
+    {
+      "path": "modloader/.data/Profiles.md",
+      "sha256": "0dcaa417c75043aa6fca542b55543c2fc20508b2cd7ac9773e82f49f33462193",
+      "size": 4191,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/Profiles.md"
+    },
+    {
+      "path": "modloader/.data/Readme.md",
+      "sha256": "8c1db2e0addaf1feb1481f34d0f192ecdd44cf77d9c2fd43d10bee95d380ac4e",
+      "size": 3562,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/Readme.md"
+    },
+    {
+      "path": "modloader/.data/licenses/boost.txt",
+      "sha256": "00ad852a3b23b6debd5f770b64214d84ac2bd3e9bc4d28180d246106984b388b",
+      "size": 1539,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/licenses/boost.txt"
+    },
+    {
+      "path": "modloader/.data/licenses/cereal.txt",
+      "sha256": "d193d8bde2c5fdc87c957841cb2c219faa9a139d510b14787da779a9b6432442",
+      "size": 1741,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/licenses/cereal.txt"
+    },
+    {
+      "path": "modloader/.data/licenses/tinympl.txt",
+      "sha256": "ff9638022eaa2119a4d5c973d4961b7e47de69c7247ba0aa539fa8efa1207f7a",
+      "size": 1564,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/licenses/tinympl.txt"
+    },
+    {
+      "path": "modloader/.data/licenses/utf8-cpp.txt",
+      "sha256": "c0aa239fbb34c870f73cff1ea03a170a5c25b8b2dbe5c068dda04a6a2086f49f",
+      "size": 1524,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/licenses/utf8-cpp.txt"
+    },
+    {
+      "path": "modloader/.data/plugins/plugins.ini",
+      "sha256": "2d534da354961d3c285e8cf11545476efd276ccb1d8b314f5f2659185f9c9bdb",
+      "size": 592,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/plugins.ini"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.asi.dll",
+      "sha256": "f3217d82ac6f036ea6ad7d059cdd2e0b693210f44de55b62cd1c0285864d9c10",
+      "size": 292864,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.asi.dll"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.asi.md",
+      "sha256": "91d62f0c7afb4d3088e05b6d609086221ef81cad2249d5fe0ff219e4157ee8b2",
+      "size": 508,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.asi.md"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.bank.dll",
+      "sha256": "cace891a95b87e4a0fb5c886acc69c992cc64fbed495140bf839e4e4655922b1",
+      "size": 269312,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.bank.dll"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.bank.md",
+      "sha256": "60084b7e4ef6e5dd5372f8df3952f0ea02d6c8ff375164b6acbd35c4dd676371",
+      "size": 927,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.bank.md"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.data.dll",
+      "sha256": "8f11cf187ee86e82b6de233ef29feb1d13e3049ce8960e7a2f7549c51774ba13",
+      "size": 3436544,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.data.dll"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.data.md",
+      "sha256": "9294181ca7743f28c078ca13eb259338b2ef74661002a24c92f7a11b70d70f25",
+      "size": 3665,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.data.md"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.dmaudio.dll",
+      "sha256": "443356fb14a416f44771f82c1ac2a034ba5ebabb14225ce0355cb0f953141c2b",
+      "size": 165376,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.dmaudio.dll"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.dmaudio.md",
+      "sha256": "3ced8a3db990f25a61df4fc84d82986bb2b805d3c2d055d17dc2a59b645f0fc4",
+      "size": 455,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.dmaudio.md"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.fx.dll",
+      "sha256": "49a178cf6250c7f3aced363438000f1db9d8a5787b55225896965bcb6c618f75",
+      "size": 353280,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.fx.dll"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.fx.md",
+      "sha256": "500688ac03414bdd17e8d084405b059953dff8ba0e71e8d46009bfb798484f0c",
+      "size": 392,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.fx.md"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.movies.dll",
+      "sha256": "92269636092b8af2c61dbdd9907f9e704745203f5c8b966fd3f2a141e5045e62",
+      "size": 157696,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.movies.dll"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.movies.md",
+      "sha256": "94875bccd5db51562c8bba69e8df96a4769285b7cd84b3cd32ad0a8073b9ed41",
+      "size": 400,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.movies.md"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.scm.dll",
+      "sha256": "a24381e1c782f45f69e4bf53811cea22a0b021fe049a72ba106d0396fe4be1c9",
+      "size": 155648,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.scm.dll"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.scm.md",
+      "sha256": "294939ab3ec2083d6928f853286c10ce62ac69eb9e212023f4e8cdd43e869798",
+      "size": 384,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.scm.md"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.sprites.dll",
+      "sha256": "dc4b337e01792abe63eda4c3a893dc38a83ab304f2730b98353e944557277893",
+      "size": 452096,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.sprites.dll"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.sprites.md",
+      "sha256": "0beda69fa492540902619bdd1f41b6878c61448c84755e13ec9fb2dbd64fbfed",
+      "size": 568,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.sprites.md"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.stream.dll",
+      "sha256": "b65afd93c4be2a3d6f4b996a1479a8107cff430938adf0e42336521b395ad196",
+      "size": 539136,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.stream.dll"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.stream.md",
+      "sha256": "69691f4b501abd2b7d815d83e04019d01906c5afd935055afdfb00d17f7f850e",
+      "size": 1449,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.stream.md"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.text.dll",
+      "sha256": "b44987532eebb4f99e65ba4e5c776ee46a33c80ff8611902dbb7e4ecb5dc6cb8",
+      "size": 187904,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.text.dll"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.text.md",
+      "sha256": "2df452bc48dfedec0f8220baa2fbfc04f5ab81b19878584c6cdfcd64639feee5",
+      "size": 426,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.text.md"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.tracks.dll",
+      "sha256": "5d9080075b77d872146318573f97f1de757b32a54aa02600cb33e89c7ba5a052",
+      "size": 190464,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.tracks.dll"
+    },
+    {
+      "path": "modloader/.data/plugins/gta3/std.tracks.md",
+      "sha256": "e4881ffdc037d2697fd18f4dc7979046b96974e885b4b7305d37a6c491824a9c",
+      "size": 469,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/plugins/gta3/std.tracks.md"
+    },
+    {
+      "path": "modloader/.data/text/1033/menu.fxt",
+      "sha256": "89e38b1ce8136187631fe44f6e15af89a4de9d1a3b926d713c2aabc18319d561",
+      "size": 1379,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/text/1033/menu.fxt"
+    },
+    {
+      "path": "modloader/.data/text/1046/menu.fxt",
+      "sha256": "fadcb437bbab536e23948fbbf21fc8ae138b67ad3aab22dfb1437419bfcfc7e1",
+      "size": 1544,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/text/1046/menu.fxt"
+    },
+    {
+      "path": "modloader/.data/text/2070/menu.fxt",
+      "sha256": "fadcb437bbab536e23948fbbf21fc8ae138b67ad3aab22dfb1437419bfcfc7e1",
+      "size": 1544,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/.data/text/2070/menu.fxt"
+    },
+    {
+      "path": "modloader/Ambiente/CLEO/No Lightning Flash.cs",
+      "sha256": "de1c427464cbf1a4d94a2eced9c09cc408c096de2815d6309948b9662b46ac47",
+      "size": 26,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/Ambiente/CLEO/No Lightning Flash.cs"
+    },
+    {
+      "path": "modloader/Crash Fix/crashes.asi",
+      "sha256": "dadd053208af345cd7b38ed2dd22e33f1fa5dc17a11f0b5eece2705d76f04f6c",
+      "size": 285696,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/Crash Fix/crashes.asi"
+    },
+    {
+      "path": "modloader/Crash Fix/crashes.cfg",
+      "sha256": "781927aa7db6b3a8a048f042e94dedae4c99ce37ab5dddb6f5897887c3d19ae6",
+      "size": 184,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/Crash Fix/crashes.cfg"
+    },
+    {
+      "path": "modloader/Crash Fix/crashes.log",
+      "sha256": "ddb6cf4df238a9b2abede718f0c903318c9ed8675ff6f5d6d8c519116b7a9d7d",
+      "size": 223,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/Crash Fix/crashes.log"
+    },
+    {
+      "path": "modloader/MixSets/MixSets.asi",
+      "sha256": "ffee9f32cbd3af9925807b2c0fac0f172d7c73e20610717692f878b16b3cb348",
+      "size": 532888,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/MixSets/MixSets.asi"
+    },
+    {
+      "path": "modloader/MixSets/MixSets.ini",
+      "sha256": "c869f5d8f73706e99485da5e822f23c963fb5dcc3ae5fd269e254ae1463459c0",
+      "size": 40141,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/MixSets/MixSets.ini"
+    },
+    {
+      "path": "modloader/MixSets/MixSets.log",
+      "sha256": "524aa2f70edc0faea7a4dc4f3a293b91cd407b91a44f64d726afc8ade85c8ef3",
+      "size": 3205,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/MixSets/MixSets.log"
+    },
+    {
+      "path": "modloader/models/effects.fxp",
+      "sha256": "d3d3ea95ee6b7a251d708001fbd75eb7febc435cdc7c30fd28956ef0decd10ba",
+      "size": 2634704,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/models/effects.fxp"
+    },
+    {
+      "path": "modloader/models/effectsPC.txd",
+      "sha256": "4b1425fcc888622b28f28bf4f95711a146128bedc7305db86c6fab90765a1183",
+      "size": 21739944,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/models/effectsPC.txd"
+    },
+    {
+      "path": "modloader/RunDLL32 Fix/rundll32exefix.asi",
+      "sha256": "b12924832293bfc9b9ffe61f4c36ed36c41bcd88148f07a8a96168f92515995e",
+      "size": 11264,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/RunDLL32 Fix/rundll32exefix.asi"
+    },
+    {
+      "path": "modloader/SilentPatch/SilentPatchSA.asi",
+      "sha256": "6124a5fdd62933bcbebd07f9af18890bf61e1e4b5e94a9deb63195ac9469f34e",
+      "size": 253952,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/SilentPatch/SilentPatchSA.asi"
+    },
+    {
+      "path": "modloader/SilentPatch/SilentPatchSA.ini",
+      "sha256": "8816fca26818f19c6df0269b9edeba3c8ec0bb6463c0d7647d13f2fffea3f6e0",
+      "size": 2113,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/SilentPatch/SilentPatchSA.ini"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/FramerateVigilante/Framerate Vigilante.url",
+      "sha256": "800524e7af24557d1954bbdd323471281db7d6442c14d16071f6639cd2d23163",
+      "size": 149,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/FramerateVigilante/Framerate Vigilante.url"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/FramerateVigilante/FramerateVigilante.ini",
+      "sha256": "19b149d8c8a8d3ffc40f2dccb6297ae645b35625a40325d6b00aef2de5682aef",
+      "size": 962,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/FramerateVigilante/FramerateVigilante.ini"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/FramerateVigilante/FramerateVigilante.SA.asi",
+      "sha256": "b33ea88574e330d04ffb27050dc5659b31b2c18c485b86ab611d420e8083079b",
+      "size": 320640,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/FramerateVigilante/FramerateVigilante.SA.asi"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/RepairGTA/RepairGTA.log",
+      "sha256": "47ea7017388e0e6a526ca4f2d71da645c492a8b6922ecfc276a51ea2ad27c4b5",
+      "size": 18,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/RepairGTA/RepairGTA.log"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/RepairGTA/RepairGTA.SA.asi",
+      "sha256": "501ce262c6ccaac30ba6fb90af3d78c0ab4e68b816be4548b3d5a6a7ed110366",
+      "size": 344360,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/RepairGTA/RepairGTA.SA.asi"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/RepairGTA/RepairGTA.url",
+      "sha256": "5b7083ccee8a36521c2fb7bd292eb8bad542243ce73bd50b2e7644243c925e8d",
+      "size": 136,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/RepairGTA/RepairGTA.url"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/RunDLL32 Fix/RunDLL32 Fix.url",
+      "sha256": "eb95cde7ae475b1319dad484922fe293eac22190b5dac7feed27c1cbc3e24c08",
+      "size": 171,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/RunDLL32 Fix/RunDLL32 Fix.url"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/RunDLL32 Fix/rundll32exefix.asi",
+      "sha256": "b12924832293bfc9b9ffe61f4c36ed36c41bcd88148f07a8a96168f92515995e",
+      "size": 11264,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/RunDLL32 Fix/rundll32exefix.asi"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/SilentPatch/SilentPatch.url",
+      "sha256": "321de89c0357c506be4c6c3be644e031a6847b385c233ef986ef43155e81a256",
+      "size": 135,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/SilentPatch/SilentPatch.url"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/SilentPatch/SilentPatchSA.asi",
+      "sha256": "908e1d12e36ba809a8ce584be0bd29239349968259a5de593f9b0cc71dbb352b",
+      "size": 441856,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/SilentPatch/SilentPatchSA.asi"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/SilentPatch/SilentPatchSA.ini",
+      "sha256": "3a2288600762070f14434e30bb8f6c0fff25ce59962a630f629ea2b83d7e1ff4",
+      "size": 3661,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/SilentPatch/SilentPatchSA.ini"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/Widescreen Fix by ThirteenAG/GTASA.WidescreenFix.asi",
+      "sha256": "b6f84a996355b9f71625e1e6bc6c72843f71b5d552892e02ecadc10bf72c6e95",
+      "size": 838144,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/Widescreen Fix by ThirteenAG/GTASA.WidescreenFix.asi"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/Widescreen Fix by ThirteenAG/GTASA.WidescreenFix.ini",
+      "sha256": "1518342573f7fe8c5d68730ad0359b00c4821e8b57f00ca2214b32bbdf174321",
+      "size": 1688,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/Widescreen Fix by ThirteenAG/GTASA.WidescreenFix.ini"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/Widescreen Fix by ThirteenAG/Widescreen Fix.url",
+      "sha256": "4694087908fefcc66a741fca54f7855e787ac5a23465fbf22eca173bbd5866c8",
+      "size": 165,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/Widescreen Fix by ThirteenAG/Widescreen Fix.url"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/Windowed Mode/III.VC.SA.WindowedMode.asi",
+      "sha256": "2d41a4bba901c05fa31e0cf246c01cfc7ec8c040f1755bd25640b72c0a0282f3",
+      "size": 802304,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/Windowed Mode/III.VC.SA.WindowedMode.asi"
+    },
+    {
+      "path": "modloader/_ESSENTIALS/Windowed Mode/III.VC.SA.WindowedMode.ini",
+      "sha256": "bac1560b8d808f3b504e21fe97acde4560a623cb9f2c0dc065ed829ed5d4273e",
+      "size": 341,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_ESSENTIALS/Windowed Mode/III.VC.SA.WindowedMode.ini"
+    },
+    {
+      "path": "modloader/_MODS/FPS Counter/cleo/FPS Counter.cs",
+      "sha256": "6a42c226da6ea5bb31dcd50b728ab2fc9d0f2dfce0ba20372e5eee9584675b52",
+      "size": 25495,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_MODS/FPS Counter/cleo/FPS Counter.cs"
+    },
+    {
+      "path": "modloader/_MODS/FPS Counter/cleo/FPS Counter.ini",
+      "sha256": "b94365df9c0bbb73afb8f8fc5f47e5a1dabe00ebfd18b0e03d4c0733379f74cb",
+      "size": 3818,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_MODS/FPS Counter/cleo/FPS Counter.ini"
+    },
+    {
+      "path": "modloader/_MODS/FPS Counter/cleo/cleo_text/FPS Counter.fxt",
+      "sha256": "08c3a7644421d45efce0e79f863f3649b858324820255fc9f154708efefb52b6",
+      "size": 505,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/modloader/_MODS/FPS Counter/cleo/cleo_text/FPS Counter.fxt"
+    },
+    {
+      "path": "movies/GTAtitles.mpg",
+      "sha256": "933b558b9a0d2bcbc6cfecde5dbdc4e42b9833785c3e6503ba5d7764d39ca36b",
+      "size": 12288,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/movies/GTAtitles.mpg"
+    },
+    {
+      "path": "movies/Logo.mpg",
+      "sha256": "272dec6ae814d6df8e588dd92752e75a1061e1989bc2a7a7e9548336f361915b",
+      "size": 1384452,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/movies/Logo.mpg"
+    },
+    {
+      "path": "SAMP/blanktex.txd",
+      "sha256": "724eff1b323771153a172abb35fcf7fbfaa88af7bab906b51181a94e08ef2e67",
+      "size": 33320,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/SAMP/blanktex.txd"
+    },
+    {
+      "path": "SAMP/CUSTOM.ide",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/SAMP/CUSTOM.ide"
+    },
+    {
+      "path": "SAMP/custom.img",
+      "sha256": "df4d0cddce05c3739a7ccee076d16bb96aed506367b1320204f776e2c8a7a422",
+      "size": 7780352,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/SAMP/custom.img"
+    },
+    {
+      "path": "SAMP/custom.img.bak",
+      "sha256": "20de16a9abe3b2bf6f9fa415d855230a9c5487433b3c77037c2ee84d5f35df38",
+      "size": 8192,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/SAMP/custom.img.bak"
+    },
+    {
+      "path": "SAMP/samaps.txd",
+      "sha256": "d7a10e2d6497865377f61061abc13c5b7d1c81f8471410c80191640e04948285",
+      "size": 656040,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/SAMP/samaps.txd"
+    },
+    {
+      "path": "SAMP/SAMP.ide",
+      "sha256": "dd66aa822943526dffe0f80af88547615672c9bb6e9f3fcfde6d6f8b860f93f5",
+      "size": 89347,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/SAMP/SAMP.ide"
+    },
+    {
+      "path": "SAMP/SAMP.img",
+      "sha256": "7755badde82981616e6cdfe7f4be37ded413979f7c881e35ad63b758ca787d2f",
+      "size": 47261696,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/SAMP/SAMP.img"
+    },
+    {
+      "path": "SAMP/SAMP.ipl",
+      "sha256": "a0c31a4593de2ffe6dc734eae06c3794dcec985f53a4e985f6b895789847a26d",
+      "size": 2291,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/SAMP/SAMP.ipl"
+    },
+    {
+      "path": "SAMP/SAMPCOL.img",
+      "sha256": "aa6dabfb4b38e3b79949bbb3aa4f90c7e4fd3909feed37335b2d656e73089490",
+      "size": 3305472,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/SAMP/SAMPCOL.img"
+    },
+    {
+      "path": "SAMP/settings.ini",
+      "sha256": "9cc5f1189d11980acac25a0181e7f5d1fcbe2be53e623a74190033c1f0fdd396",
+      "size": 426,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/SAMP/settings.ini"
+    },
+    {
+      "path": "scripts/global.ini",
+      "sha256": "4996e00167f7ab9e42504cebc17e636c576c277a2b67b5a6f6e742335f132735",
+      "size": 154,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/scripts/global.ini"
+    },
+    {
+      "path": "text/american.gxt",
+      "sha256": "d6e2566d7b85d1b6f913938bf672c0915dfc5db08d6ec826eecffda2ba21589f",
+      "size": 738256,
+      "url": "https://raw.githubusercontent.com/Duffyto/naruto-rp-updates/main/modpack/text/american.gxt"
+    }
+  ]
+}
